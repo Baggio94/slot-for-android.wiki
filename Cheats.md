@@ -1,0 +1,20 @@
+# Cheats
+
+slot. includes every cheat of RetroArch's database ([libretro-database](https://github.com/libretro/libretro-database)) for Game Boy, Game Boy Color, Game Boy Advance, NES, Super Nintendo and Mega Drive.
+
+## Use a cheat
+
+1. While playing, open the [Game Menu](Game-Menu) and choose **Cheats**.
+2. slot. finds the game's cheats by its checksum, or by its name.
+3. Press **A** on a cheat to turn it on or off.
+
+| Button | Action |
+|---|---|
+| A | Turn the cheat on or off |
+| L1 / R1 | Change cheat file (Game Genie, Action Replay...) when the game has several |
+| Y | Turn every cheat off |
+| B | Back |
+
+The cheats you turn on are remembered for that game and applied again the next time you start it.
+
+If the page says **No cheats for this game**, the database has none for this version of the game.

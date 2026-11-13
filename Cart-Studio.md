@@ -1,0 +1,34 @@
+# Cart Studio
+
+slot. downloads your cartridges' labels automatically while you're online, for every system, rom hacks included. They come from slot. for Android's own label collection.
+
+Cart Studio lets you change a cartridge's label and look, directly on the handheld.
+
+## One cartridge
+
+Highlight a cartridge on the shelf and press **X**.
+
+| Row | What it does |
+|---|---|
+| **Label** | **Current**, **Real Label**, **Logo Only**, **slot. label**, **Search game…** (use another game's label, found by name) or **Picture…** (one of your own images). |
+| **Background** | The colour behind a logo. |
+| **Colour** | The shell colour. Press **A** for a chart of the system's real shell colours, followed by other colours. |
+| **Finish** | **Original**, **Solid**, **Clear**, **Solid glitter** or **Clear glitter**. |
+| **Shape** | The cartridge mould, for systems that had several (for example Famicom or Japanese Mega Drive cartridges). |
+
+Press **A** to save. The cartridge changes on the shelf right away.
+
+## A whole system
+
+Press **START → Cart Studio** to see every cartridge of a system at once.
+
+| Button | Action |
+|---|---|
+| L1 / R1 | Change system |
+| L2 / R2 | Jump from letter to letter |
+| A | Edit a cartridge |
+| SELECT | Change the size of the cartridges on the page |
+| Y | Save every edited cartridge |
+| B | Leave (slot. asks before dropping unsaved changes) |
+
+Edited cartridges wait on the page until you press **Y**.
