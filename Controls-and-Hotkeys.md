@@ -4,7 +4,7 @@
 
 The KONKR's round top button is called the **slot. cap**. Press it to insert a cartridge, hold it while playing to save and eject.
 
-On a Retroid Pocket, the round centre key works the same way. On any handheld, **SELECT + X** works like a tap on the slot. cap while playing, and **SELECT + START** saves and ejects.
+On a Retroid Pocket, the round centre key works the same way. On the Anbernic RG Rotate, it's the middle button. On any handheld, **SELECT + X** works like a tap on the slot. cap while playing, and **SELECT + START** saves and ejects.
 
 Unlike the original slot., this port uses **START** for the main menu and **SELECT** to choose a game's core on the shelf.
 
@@ -62,6 +62,10 @@ Double-tap the slot. cap while playing.
 | X | Undo the last save or load, within 30 seconds |
 | B | Back to the game |
 
+## In the menus
+
+In long menus, **L1 / R1** jump a screen up or down (**L2 / R2** in Cheats).
+
 ## Changing the controls
 
 Open **START → Settings → Controls**.
@@ -99,6 +103,7 @@ For each port:
 - **Console buttons** (A, B, Start, Select... depending on the system): which of your buttons plays each console button. Press **A**, then the button. **Y** clears it.
 - **X / Y** (Game Boy Advance, Game Boy, Game Boy Color, NES): **Turbo A / B** (hold X or Y for rapid A or B), **B / A** (X plays B, Y plays A), or **None**.
 - **L1 / R1** (Game Boy, Game Boy Color, NES): on Port 1, **Screen Size** (default), **Load / Save**, **Turbo A / B**, **A / B**, **Palette - / +** (Game Boy only), **Shader - / +** or **None**. On Port 2, **Turbo A / B**, **A / B** or **None** (default).
+- **C / Z** (every system but the Mega Drive, with a six-button pad such as the Retroid Pocket Classic 6-button): the same choices as L1 / R1, C taking the first and Z the second. **None** by default. On the Mega Drive, the pad's C and Z can play the console's C and Z.
 - **Reset to Default**: back to the system's layout.
 
 Values set by the system show dimmed on a game's page; values the game sets itself show bright.

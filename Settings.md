@@ -27,20 +27,39 @@ The defaults below are those of a new installation. When you update from an olde
 
 ## Settings menu
 
-**START → Settings** has six pages: [Interface](#interface), [Systems](#systems), [Gameplay](#gameplay), [Emulation](#emulation), [Controls](#controls) and [Status Bar](#status-bar).
+**START → Settings** has six pages: [Interface](#interface), [Systems](#systems), [Gameplay](#gameplay), [Emulation](#emulation), [Controls](#controls) and, on the RG Rotate, [Handheld](RG-Rotate#closing-the-screen).
 
 ### Interface
 
 | Setting | Values | Default | What it does |
 |---|---|---|---|
-| **Wallpaper** | None, Random, Shelf, Default, Default Blur, and your imported images | None | The picture behind the shelves. **Random** picks one of your images. **Shelf** gives each shelf its own picture. |
-| **Shelf** | A shelf name | | Shown when Wallpaper is **Shelf**. Chooses the shelf that **Import Wallpaper** and **Delete Wallpaper** apply to. |
-| **Wallpaper Tint** | Off, Low, Medium, High | Off | Darkens your own wallpaper so the cartridges stand out. Dimmed when no personal image is shown. |
-| **Theme** | Dark, Light, Original | Dark | **Original** is the dark theme with each console's slot in that console's own colours. |
+| **Theme** | Dark, OLED, Light, Original | Dark | The colours of the menus and shelves. **OLED** is true black. **Original** shows each console's slot in that console's own colours. |
+| **Wallpaper** | | | Opens the Wallpaper page (below). |
 | **Recents** | ON, OFF | OFF | Adds the Recents shelf, with the games you played last. |
 | **Game Titles** | ON, OFF | OFF | Shows the game's name under the cartridge. |
-| **Import Wallpaper** | | | Pick an image on your handheld to use as wallpaper. |
-| **Delete Wallpaper** | | | Removes the imported image shown. Dimmed when there is none. |
+| **Status Bar** | | | Opens the Status Bar page (below). |
+
+#### Wallpaper
+
+| Setting | Values | Default | What it does |
+|---|---|---|---|
+| **Shelf** | General, then each shelf with games | General | The shelf whose wallpaper you set. **General** is used by every shelf without its own. |
+| **Wallpaper** | None, Random (General only), Default, Default Blur, and your imported images | None | The picture behind the shelf. **None** shows the theme's colour. On a shelf, **General** uses the General wallpaper. |
+| **Wallpaper Tint** | Off, Low, Medium, High | Off | Darkens your own wallpaper so the cartridges stand out. |
+| **Import Wallpaper** | | | Pick an image on your handheld for the shelf shown. |
+| **Delete Wallpaper** | | | Removes the imported image shown. |
+
+#### Status Bar
+
+The clock, battery and status icons shown on the shelf.
+
+| Setting | Values | Default | What it does |
+|---|---|---|---|
+| **Clock & Battery** | TOP, BOTTOM | TOP | Where the clock and battery are shown. |
+| **Icons** | TOP, BOTTOM | TOP | Where the Wi-Fi, Bluetooth and app icons are shown. |
+| **Wi-Fi & Bluetooth** | OFF, WI-FI, BLUETOOTH, BOTH | OFF | Which connection icons are shown. |
+| **Apps** | OFF, ALL, RUNNING | OFF | Icons for SleepManager, BasicSync and Syncthing when they are installed. **ALL** shows stopped apps dimmed, **RUNNING** shows only the running ones. |
+| **Time Format** | 12 HR, 24 HR | 24 HR | Clock format. |
 
 ### Systems
 
@@ -90,18 +109,6 @@ In a game's Emulation page, Boktai games add **Sun** and motion games add **Sens
 ### Controls
 
 **Port 1**, **Port 2**, **Hotkeys** and **Reset to Default**. See [Controls & Hotkeys](Controls-and-Hotkeys#changing-the-controls).
-
-### Status Bar
-
-The clock, battery and status icons shown on the shelf.
-
-| Setting | Values | Default | What it does |
-|---|---|---|---|
-| **Clock & Battery** | TOP, BOTTOM | TOP | Where the clock and battery are shown. |
-| **Icons** | TOP, BOTTOM | TOP | Where the Wi-Fi, Bluetooth and app icons are shown. |
-| **Wi-Fi & Bluetooth** | OFF, WI-FI, BLUETOOTH, BOTH | OFF | Which connection icons are shown. |
-| **Apps** | OFF, ALL, RUNNING | OFF | Icons for SleepManager, BasicSync and Syncthing when they are installed. **ALL** shows stopped apps dimmed, **RUNNING** shows only the running ones. |
-| **Time Format** | 12 HR, 24 HR | 24 HR | Clock format. |
 
 ## About
 

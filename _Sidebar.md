@@ -19,5 +19,6 @@
 - [Cheats](Cheats)
 - [Special Games](Special-Games)
 - [Apps & Home Launcher](Apps-and-Home-Launcher)
+- [RG Rotate](RG-Rotate)
 
 **[Credits](Credits)**
