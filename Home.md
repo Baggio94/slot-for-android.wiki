@@ -1,6 +1,6 @@
 # slot. for Android guide
 
-slot. for Android shows your games as cartridges on a shelf. You pick one, insert it, play, and eject it when you're done. This guide explains each screen and each setting of the app, as of version 2.3.0.
+slot. for Android shows your games as cartridges on a shelf. You pick one, insert it, play, and eject it when you're done. This guide explains each screen and each setting of the app, as of version 2.4.0.
 
 ## Start here
 
@@ -24,6 +24,10 @@ slot. for Android shows your games as cartridges on a shelf. You pick one, inser
 - [Cheats](Cheats): RetroArch's cheat database, game by game.
 - [Special Games](Special-Games): Boktai's sun sensor and motion games.
 - [Apps & Home Launcher](Apps-and-Home-Launcher): open other apps, use slot. as your home screen.
+
+## Devices
+
+- [RG Rotate](RG-Rotate): the settings for the best experience, the middle button, and what the screen shows when closed.
 
 ## Systems and cores
 
