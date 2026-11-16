@@ -21,7 +21,9 @@ Then in slot.: **START → Settings → Handheld → Sleep When Closed → ON**,
 | Button | Action |
 |---|---|
 | Middle button | Works like the slot. cap: tap to insert a cartridge or open the Game Menu, double-tap for the Save State Switcher, hold to save and eject |
-| Round side button | Left to Android |
+| Round side button | Hold to open slot. |
+
+Always open slot. by holding the round side button, so the middle button works as the slot. cap.
 
 ## Closing the screen
 
