@@ -14,6 +14,8 @@ For the best experience with slot., set these on your RG Rotate:
 
 Then in slot.: **START → Settings → Handheld → Sleep When Closed → ON**, and allow the permission Android asks for.
 
+Always open slot. by holding the round side button, so the middle button works as the slot. cap.
+
 **Known issue** — Opening the RG Rotate can briefly show Android's lock screen clock. Android shows its lock screen first when the RG Rotate wakes, and slot. can't come back any sooner without Android stopping it. A black lock screen wallpaper hides it well. If you know a fix, please [open an issue](https://github.com/Baggio94/slot-for-android/issues).
 
 ## Buttons
