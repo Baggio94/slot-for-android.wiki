@@ -5,7 +5,7 @@
 - An Android handheld with an ARM64 processor.
 - Android 12 or later.
 
-slot. was first made for the KONKR Pocket Advance and adapts to other handhelds: square screens such as the Retroid Pocket Classic, 4:3, 3:2 and widescreen screens.
+slot. was first made for the KONKR Pocket Advance and adapts to other handhelds: square screens such as the RG Rotate, near-square ones such as the Retroid Pocket Classic, 4:3, 3:2 and widescreen screens.
 
 ## Install
 
@@ -41,9 +41,9 @@ Labels are downloaded automatically while you are online. See [Cart Studio](Cart
 
 In **START → Library** you can also choose:
 
-- **Choose BIOS Folder**: a folder with `gba_bios.bin`, `gbc_bios.bin` or `gb_bios.bin`. slot. copies the valid files it finds. Games run without a BIOS.
-- **Choose Save Folder**: where in-game saves are written.
-- **Choose Save State Folder**: where save states are written.
+- **Choose slot. Folder**: where slot. keeps its own data (saves, states, labels, settings), so you can back it up or take it to another handheld. See [slot. Folder](slot.-Folder).
+- **Choose BIOS Folder**: a folder with `gba_bios.bin`, `gbc_bios.bin` or `gb_bios.bin`. slot. copies the valid files it finds. Games run without a BIOS. With [RomM](RomM), slot. can also get them from your server.
+- **Saves & States → Choose Save Folder** and **Choose Save State Folder**: where in-game saves and save states are written, for example RetroArch's.
 
 If you also use RetroArch, you can point these folders to RetroArch's. See [Cores & Saves](Cores-and-Saves).
 
@@ -52,6 +52,8 @@ If you also use RetroArch, you can point these folders to RetroArch's. See [Core
 slot. can check for updates and install them from **START → About**. See [Settings → About](Settings#about).
 
 You can also download a newer APK and install it over the current one.
+
+With a [slot. folder](slot.-Folder), your saves and settings are safe there too.
 
 > **Don't uninstall slot. or clear its data before updating.** Your settings, and any saves stored inside the app, would be deleted.
 

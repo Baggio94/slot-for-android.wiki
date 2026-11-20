@@ -18,3 +18,7 @@ slot. includes every cheat of RetroArch's database ([libretro-database](https://
 The cheats you turn on are remembered for that game and applied again the next time you start it.
 
 If the page says **No cheats for this game**, the database has none for this version of the game.
+
+## Your own cheats
+
+With a [slot. folder](slot.-Folder), put RetroArch `.cht` files in its `CustomCheats` folder, in the system's folder, named exactly like the game's ROM: for example `CustomCheats/GBA/Golden Sun (USA).cht`. They show first in the game's Cheats, as **My Cheats**.

@@ -17,13 +17,21 @@ The defaults below are those of a new installation. When you update from an olde
 
 | Row | What it does |
 |---|---|
+| **Choose slot. Folder** | Where slot. keeps its own data. Shows **INTERNAL STORAGE** or **SD CARD** once chosen. See [slot. Folder](slot.-Folder). |
 | **Choose ROM Folder** | Your parent ROM folder, not a system's folder. See [Getting Started](Getting-Started#add-your-games). |
-| **RomM Server** | Download games from your own RomM server. See [RomM](RomM). |
 | **Choose BIOS Folder** | A folder with `gba_bios.bin`, `gbc_bios.bin` or `gb_bios.bin`. Optional. |
-| **Choose Save Folder** | Where in-game saves are written. |
-| **Choose Save State Folder** | Where save states are written. |
-| **Share Core Saves** | **ON** / **OFF** (default **OFF**). When on, a game keeps the same in-game save when you switch it to its other core. See [Cores & Saves](Cores-and-Saves#share-core-saves). |
+| **Saves & States** | Opens the Saves & States page (below). |
+| **RomM Server** | Download games from your own RomM server. See [RomM](RomM). |
 | **Refresh Library** | Scans the ROM folder again, after you add or remove games outside slot. |
+
+### Saves & States
+
+| Row | Values | Default | What it does |
+|---|---|---|---|
+| **Choose Save Folder** | | | Where in-game saves are written. |
+| **Choose Save State Folder** | | | Where save states are written. |
+| **Share Core Saves** | ON, OFF | OFF | A game keeps the same in-game save when you switch it to its other core. See [Cores & Saves](Cores-and-Saves#share-core-saves). |
+| **Sync Saves with RomM** | ON, OFF | OFF | Sends your in-game saves to your RomM server and brings back the newer one. Shows **OFF** until RomM is connected. See [RomM](RomM#sync-saves). |
 
 ## Settings menu
 
@@ -36,7 +44,7 @@ The defaults below are those of a new installation. When you update from an olde
 | **Theme** | Dark, OLED, Light, Original | Dark | The colours of the menus and shelves. **OLED** is true black. **Original** shows each console's slot in that console's own colours. |
 | **Wallpaper** | | | Opens the Wallpaper page (below). |
 | **Recents** | ON, OFF | OFF | Adds the Recents shelf, with the games you played last. |
-| **Game Titles** | ON, OFF | OFF | Shows the game's name under the cartridge. |
+| **Game Titles** | ON, OFF | OFF | Shows the game's name under the cartridge. A long title shrinks to fit the screen, then scrolls. |
 | **Status Bar** | | | Opens the Status Bar page (below). |
 
 #### Wallpaper
@@ -44,8 +52,10 @@ The defaults below are those of a new installation. When you update from an olde
 | Setting | Values | Default | What it does |
 |---|---|---|---|
 | **Shelf** | General, then each shelf with games | General | The shelf whose wallpaper you set. **General** is used by every shelf without its own. |
-| **Wallpaper** | None, Random (General only), Default, Default Blur, and your imported images | None | The picture behind the shelf. **None** shows the theme's colour. On a shelf, **General** uses the General wallpaper. |
-| **Wallpaper Tint** | Off, Low, Medium, High | Off | Darkens your own wallpaper so the cartridges stand out. |
+| **Wallpaper** | None, Default, slot., Random (General only), and your imported images | None | The picture behind the shelf. **None** shows the theme's colour. **Default** is the shelf's own mosaic, in your theme's colours. **slot.** is the wood. On a shelf, **General** uses the General wallpaper. |
+| **Blur** | OFF, 10 % to 100 % | OFF | Softens the wallpaper so the cartridges stand out. |
+| **Halo** | OFF, 10 % to 100 % | OFF | With **Default**: makes the mosaic's lines faint in a soft glow. |
+| **Tint** | OFF, 10 % to 100 % | OFF | With your own image or **Random**: darkens the wallpaper. Greyed out with the other wallpapers. |
 | **Import Wallpaper** | | | Pick an image on your handheld for the shelf shown. |
 | **Delete Wallpaper** | | | Removes the imported image shown. |
 
@@ -60,6 +70,8 @@ The clock, battery and status icons shown on the shelf.
 | **Wi-Fi & Bluetooth** | OFF, WI-FI, BLUETOOTH, BOTH | OFF | Which connection icons are shown. |
 | **Apps** | OFF, ALL, RUNNING | OFF | Icons for SleepManager, BasicSync and Syncthing when they are installed. **ALL** shows stopped apps dimmed, **RUNNING** shows only the running ones. |
 | **Time Format** | 12 HR, 24 HR | 24 HR | Clock format. |
+
+Under 15 % and not charging, the battery turns red. Under 10 %, a small red battery blinks over the game.
 
 ### Systems
 
@@ -108,11 +120,13 @@ In a game's Emulation page, Boktai games add **Sun** and motion games add **Sens
 
 ### Controls
 
-**Port 1**, **Port 2**, **Hotkeys** and **Reset to Default**. See [Controls & Hotkeys](Controls-and-Hotkeys#changing-the-controls).
+**Port 1**, **Port 2**, **Hotkeys**, **Touchscreen** (on handhelds with a touchscreen) and **Reset to Default**. See [Controls & Hotkeys](Controls-and-Hotkeys#changing-the-controls).
 
 ## About
 
-Shows the installed version and checks for updates.
+Shows the installed version and checks for updates. When an update is found, **Update available** shows on the About row of the main menu.
+
+Press **X** to save slot.'s log to a file. Attach it to an [issue](https://github.com/Baggio94/slot-for-android/issues) when something goes wrong.
 
 | Row | What it does |
 |---|---|

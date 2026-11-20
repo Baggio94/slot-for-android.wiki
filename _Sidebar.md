@@ -10,6 +10,7 @@
 - [Settings](Settings)
 - [Screen, Shaders & Effects](Screen-Shaders-and-Effects)
 - [Cores & Saves](Cores-and-Saves)
+- [slot. Folder](slot.-Folder)
 
 **Features**
 - [Cart Studio](Cart-Studio)
@@ -20,7 +21,9 @@
 - [Special Games](Special-Games)
 - [Apps & Home Launcher](Apps-and-Home-Launcher)
 
-**Devices**
+**Handhelds**
+- [KONKR Pocket Advance](KONKR-Pocket-Advance)
+- [Retroid Pocket Classic](Retroid-Pocket-Classic)
 - [RG Rotate](RG-Rotate)
 
 **[Credits](Credits)**

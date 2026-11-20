@@ -22,3 +22,18 @@
 | B | Back |
 
 Games already on your shelves are marked **ON SHELF**. Downloaded games go into your ROM folder, in the system's folder (an existing one, or a new one named as ES-DE does), and appear on their shelf.
+
+## Sync saves
+
+Turn on **START → Library → Saves & States → Sync Saves with RomM**.
+
+- After each save, slot. sends the game's in-game save (and its clock, for games that have one) to RomM.
+- When you start a game, slot. brings back RomM's save if it's newer. If both changed, slot. asks **KEEP THIS ONE** or **USE ROMM'S**. The other one is kept.
+- If the save was deleted on another handheld, slot. asks **DELETE IT** or **KEEP IT**.
+- With **Share Core Saves**, mGBA and gpSP share one save on RomM too.
+- Save states stay on the handheld.
+- If the server can't be reached, the game starts after 2 seconds at most, with this handheld's save.
+
+## BIOS
+
+If slot. has no Game Boy, Game Boy Color or Game Boy Advance BIOS, it gets them from your RomM server with your games.

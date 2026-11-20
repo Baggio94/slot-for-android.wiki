@@ -6,7 +6,7 @@ Cart Studio lets you change a cartridge's label and look, directly on the handhe
 
 ## One cartridge
 
-Highlight a cartridge on the shelf and press **X**.
+Highlight a cartridge on the shelf and press **X**, or hold it on a touchscreen.
 
 | Row | What it does |
 |---|---|

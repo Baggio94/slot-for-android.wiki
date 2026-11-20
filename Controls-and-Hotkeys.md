@@ -4,7 +4,7 @@
 
 The KONKR's round top button is called the **slot. cap**. Press it to insert a cartridge, hold it while playing to save and eject.
 
-On a Retroid Pocket, the round centre key works the same way. On the Anbernic RG Rotate, it's the middle button. On any handheld, **SELECT + X** works like a tap on the slot. cap while playing, and **SELECT + START** saves and ejects.
+On a Retroid Pocket, the round centre key works the same way. On the Anbernic RG Rotate, it's the middle button. See [KONKR Pocket Advance](KONKR-Pocket-Advance), [Retroid Pocket Classic](Retroid-Pocket-Classic) and [RG Rotate](RG-Rotate). On any handheld, **SELECT + X** works like a tap on the slot. cap while playing, and **SELECT + START** saves and ejects.
 
 Unlike the original slot., this port uses **START** for the main menu and **SELECT** to choose a game's core on the shelf.
 
