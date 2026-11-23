@@ -4,6 +4,9 @@ The slot. folder is where slot. keeps its own data: your saves, save states, lab
 
 Without a slot. folder, this data stays inside the app, and uninstalling slot. or clearing its data deletes it.
 
+
+The 3.0 systems use this same portable folder. Some cores keep battery saves with extensions other than `.srm` (`.eeprom`, `.eep`, `.flash`, `.ngf`); those files and same-core save states can be carried like the existing systems. A folder shared through Syncthing also carries your **manual** state slots; the optional RomM State Sync feature is limited to the automatic resume state. See [[Cores & Saves|Cores-and-Saves]] and [[RomM]].
+
 ## Choose it
 
 1. Open **START → Library → Choose slot. Folder**.

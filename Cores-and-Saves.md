@@ -2,27 +2,30 @@
 
 ## Cores
 
-Each system has two emulation cores.
+slot. 3.0 has **12 shelves**. Most offer two cores; WonderSwan and Pokémon mini have just one.
 
 | System | Default core | Other core |
-|---|---|---|
+| --- | --- | --- |
 | Game Boy Advance | mGBA | gpSP |
-| Game Boy Color | mGBA | Gambatte |
-| Game Boy | mGBA | Gambatte |
+| Game Boy / Color | mGBA | Gambatte |
 | NES | FCEUmm | Nestopia |
 | Super Nintendo | Snes9x | bsnes |
 | Mega Drive | Genesis Plus GX | PicoDrive |
+| Master System | Genesis Plus GX | Gearsystem |
+| Game Gear | Genesis Plus GX | Gearsystem |
+| Neo Geo Pocket / Color | Beetle NeoPop | RACE |
+| WonderSwan / Color | Beetle WonderSwan | — |
+| Atari Lynx | Handy | Beetle Lynx |
+| Pokémon mini | PokeMini | — |
 
-- **For a whole system:** **START → Settings → Systems → [system] → Default Core**.
-- **For one game:** press **SELECT** on its cartridge and pick a chip. See [Shelves](Shelves#choosing-a-core).
+- For a whole system: **START → Settings → Systems → [system] → Default Core** (where two cores exist).
+- For a game: **SELECT** on its cartridge and choose a core.
+- RetroAchievements on Super Nintendo use Snes9x, not bsnes.
+- Master System multiplayer needs Genesis Plus GX; Gearsystem does not offer netplay. On the other five newly added system shelves there is no multiplayer in 3.0.
+- Beetle Lynx requires `lynxboot.img`. Handy works without it.
+- Auto and manual save states are **core-specific**; a state from one core cannot load in another.
 
-The core matters for a few features:
-
-- **RetroAchievements** on Super Nintendo need Snes9x.
-- **Multiplayer** needs the same core on both handhelds. Some modes exist only on one core. See [Multiplayer](Multiplayer).
-- **Save states** only load in the core that made them.
-
-A game's own settings (from its Game Menu) are kept per game and per core.
+A game's individual emulation and visual settings are saved per game/core where appropriate. See [[Settings]] and [[Multiplayer]].
 
 ## Saves
 
@@ -37,21 +40,15 @@ By default both live inside the app. Choose your own folders in **START → Libr
 
 ## Share Core Saves
 
-**START → Library → Saves & States → Share Core Saves** (default **OFF**).
-
-When it's on and you switch a game to its other core, slot. carries your in-game save over, so you keep playing where you left off. It works on every system. If both cores already have a different save for a Game Boy Advance game, slot. asks which one to keep.
-
-Save states can't be shared between cores.
+**START → Library → Saves & States → Share Core Saves** (default OFF) copies compatible in-game saves between available cores of a system. This is not the same as sharing states: those must stay with their original core. Systems with only one core have no alternate to share with, and a different save format or core behavior may limit interchange.
 
 ## RetroArch
 
-slot. reads and writes the same save files and save states as RetroArch.
+slot. uses RetroArch-style per-core save folders and auto/manual states. Point **Choose Save Folder** and **Choose Save State Folder** at RetroArch's folders, then enable RetroArch's per-core organization. Choose the **same core** when you want a save state to load in either app.
 
-1. In **START → Library → Saves & States**, choose RetroArch's save folder as **Save Folder** and its state folder as **Save State Folder**.
-2. In RetroArch, turn on the options that sort saves and states into folders by core.
-3. Use the same core in both apps for save states.
+Not all in-game saves end in `.srm`: Handy (Lynx) uses `.eeprom`, PokeMini uses `.eep`, Beetle NeoPop uses `.flash` and RACE uses `.ngf`. Most other cores use `.srm` (with `.rtc` where applicable). Their filenames and formats matter when moving them between apps or devices.
 
-In-game saves and real-time clock data work across both apps. Save states work when the core is the same.
+The [[slot. Folder|slot.-Folder]], RetroArch folder selection and [[RomM]] sync solve different needs and can be used separately. RomM state sync moves **only auto-resume states** for the matching core, not every manual state slot.
 
 ## Deleted saves
 
@@ -63,6 +60,10 @@ When a save or save state slot. knows is deleted outside slot. (in RetroArch's f
 ## Two saves for one game
 
 When this handheld and your slot. folder each have a different save for a game, slot. asks **THIS HANDHELD'S** or **THE FOLDER'S** when you start it. The other one is kept in the folder's `Conflicts` folder.
+
+## RomM state syncing
+
+3.0 adds **START → Library → Saves & States → Sync States with RomM**. First enable **Sync Saves with RomM**. After Save & Eject, slot. can upload the game's `.state.auto` and screenshot; before launch, it can retrieve the server's newer state for **the same core**. If both versions changed, you choose one and the other is kept. A state is never resumed over a newer in-game save. See [[RomM]].
 
 ## Syncthing
 

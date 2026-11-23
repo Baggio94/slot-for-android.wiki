@@ -1,6 +1,8 @@
 # Cheats
 
-slot. includes every cheat of RetroArch's database ([libretro-database](https://github.com/libretro/libretro-database)) for Game Boy, Game Boy Color, Game Boy Advance, NES, Super Nintendo and Mega Drive.
+slot. includes files from [RetroArch's libretro-database](https://github.com/libretro/libretro-database) for **nine shelves**: Game Boy, Game Boy Color, Game Boy Advance, NES, Super Nintendo, Mega Drive, **Master System, Game Gear and WonderSwan/Color**. Availability still depends on the individual game and emulation core.
+
+**Not available in 3.0:** Neo Geo Pocket/Color (Beetle NeoPop and RACE), Atari Lynx (Handy and Beetle Lynx) and Pokémon mini (PokeMini). Those cores do not apply RetroArch cheat codes, so slot. does not offer built-in cheats for them. Adding a `.cht` file will not make those cores apply cheats.
 
 ## Use a cheat
 

@@ -4,6 +4,11 @@ slot. downloads your cartridges' labels automatically while you're online, for e
 
 Cart Studio lets you change a cartridge's label and look, directly on the handheld.
 
+
+### New cartridges in 3.0
+
+Master System, Game Gear, Neo Geo Pocket/Color, WonderSwan/Color, Atari Lynx and Pokémon mini have distinct cartridge shells, electronics, label shapes and slot bars. Cart Studio's **Colour**, **Original/Solid/Clear** and **Solid glitter/Clear glitter** finishes can be used with these new models. Where a system had different cartridge moulds, **Shape** offers the matching versions. Labels from the slot. for Android art collection follow the cartridge's label area. Original-style transparent materials and special cartridge variants keep the underlying board visible when applicable.
+
 ## One cartridge
 
 Highlight a cartridge on the shelf and press **X**, or hold it on a touchscreen.

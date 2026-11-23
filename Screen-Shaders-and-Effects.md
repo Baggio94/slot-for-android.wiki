@@ -5,37 +5,30 @@ The screen options of each system are set in **START → Settings → Systems �
 ## Screen Size
 
 | Value | What it does |
-|---|---|
-| **Integer** | Scales the picture by a whole number, so every game pixel has the same size. The sharpest option. On screens narrower than 4:3, NES and Super Nintendo use the next size up and lose a few pixels at the edges. |
-| **Original Ratio** | Fills the screen's height and keeps the system's shape. |
-| **Stretch** | Fills the whole screen. |
+| --- | --- |
+| Integer | Whole-number scaling. NES/SNES and selected 256-pixel Master System/Mega Drive games on screens narrower than 4:3 use the next larger integer scale, cropping a little at the edges. |
+| Original Ratio | Fills the available height without stretching the system's intended aspect ratio. |
+| Stretch | Fills the panel, even if that changes the shape. |
 
-At Original Ratio, the NES, Super Nintendo and Mega Drive show in 4:3, as on a TV. On screens narrower than 4:3 (such as square screens), NES and Super Nintendo show in 8:7 with square pixels instead, and the NES hides 8 lines at the top and bottom, as a TV did.
+NES and Super Nintendo on narrow displays (square and near-square) use square pixels: a 256×224 image is **8:7**. On these screens the NES hides eight lines at the top and bottom, making its picture 256×224. On wider displays they keep the usual **4:3** TV shape.
 
-In game, **SELECT + Up / Down** change the size. On Game Boy, Game Boy Color and NES, **L1 / R1** do it too.
+**Master System and Mega Drive** normally remain **4:3**. On narrow screens, the games identified as using a 256-wide picture can switch to square-pixel **8:7** and integer overscale; their 320-wide title screens or menus keep 4:3. Other games are not forced into 8:7. These are 3.0 adjustments, not a change to all Mega Drive titles.
 
-When the picture already has the shape of your screen (Game Boy Advance on a 3:2 screen), the Screen Size row is not shown.
+Game Gear uses square 160×144 pixels (**10:9**); Neo Geo Pocket uses 160×152, WonderSwan is 224×144 or 144×224 for vertical games, Lynx 160×102 and Pokémon mini 96×64. A WonderSwan game's upright orientation and controls are handled automatically.
+
+In-game **SELECT + Up/Down** changes Screen Size. Rows disappear when the system already fills a handheld's native shape (for example GBA on 3:2).
 
 ## Shaders
 
-A shader changes how the picture is drawn, for example to imitate an LCD grid or a CRT TV. **SELECT + A / B** switch to the next or previous shader while playing.
+A shader changes how the picture is drawn. While playing, use **SELECT + A/B** for next/previous shader. Choose a default from **START → Settings → Systems → [system] → Shader** or override it for a game in the Game Menu.
 
-**Game Boy Advance**: Off, Sharp Bilinear, LCD1x, LCD3x, zfast LCD, Simpletex, Dot, LCD Grid V2, Grid V2 + GBA, AGB-001, AGS-001.
+- **Game Boy Advance:** Off, Sharp Bilinear, LCD1x, LCD3x, zfast LCD, Simpletex, Dot, LCD Grid V2, Grid V2 + GBA, AGB-001, AGS-001.
+- **Game Boy / Color:** the existing GB/GBC LCD shaders, including Dot Matrix (GB) and Dot Matrix Color (GBC).
+- **NES, Super Nintendo, Mega Drive, Master System:** Off; zfast-crt, fakelottes, crt-pi, crt-easymode, crt-hyllian, crt-aperture, GDV Trinitron, CRT Geom Deluxe, crt-royale; Super Eagle, xBR-lv2 and SABR.
+- **Game Gear, Neo Geo Pocket/Color, WonderSwan/Color and Atari Lynx:** Off, Sharp Bilinear, LCD1x, LCD3x, zfast LCD, Simpletex, Dot, LCD Grid V2.
+- **Pokémon mini:** Off or Sharp Bilinear; the PokeMini core separately offers LCD Filter (Dot Matrix/Scanlines/None), LCD Mode and Palette.
 
-**Game Boy Color**: Off, Sharp Bilinear, Grid, LCD1x, LCD3x, zfast LCD, Simpletex, Dot, LCD Grid V2, Dot Matrix Color.
-
-**Game Boy**: Off, Sharp Bilinear, Grid, LCD1x, LCD3x, zfast LCD, Simpletex, Dot, LCD Grid V2, Dot Matrix.
-
-**NES, Super Nintendo, Mega Drive**: Off, zfast-crt, fakelottes, crt-pi, crt-easymode, crt-hyllian, crt-aperture, GDV Trinitron, CRT Geom Deluxe, crt-royale, Super Eagle, xBR-lv2, SABR. The CRT shaders come first, from the lightest to the heaviest, then the pixel art smoothers.
-
-A few notes:
-
-- **LCD3x** is the default on the Game Boys and **zfast-crt** on the home consoles.
-- Most LCD shaders keep every game pixel the same width at any screen size, by blending only the screen pixels that sit between two game pixels.
-- **Grid V2 + GBA** includes its own GBA colours: Color Correction then shows **BUILT-IN**.
-- **Simpletex** draws the picture on a paper texture.
-- **Dot Matrix** draws the original Game Boy's dots in your palette's colours. **Dot Matrix Color** is its Game Boy Color version.
-- Heavier shaders such as crt-royale need a more powerful GPU. If a game slows down, try a lighter shader or set **Frame Pacing** to RESPONSIVE ([Settings → Emulation](Settings#emulation)).
+New-system defaults: **zfast-crt** on Master System, **LCD3x** on Game Gear, Neo Geo Pocket, WonderSwan and Lynx, **Off** on Pokémon mini. The existing GB/GBC/GBA defaults are unchanged. Some heavier CRT shaders need more GPU power.
 
 ## Color Correction
 
@@ -47,18 +40,24 @@ Game Boy only. When **ON** (default), Game Boy games are coloured with a palette
 
 ## Bezel
 
-An overlay around the picture: the slot. bezel on Game Boy and Game Boy Color, and [Watomsk](https://github.com/Watomsk/Overlays)'s designs for every system.
+Overlays appear when the screen leaves room around a system's picture. Older systems retain the existing slot./Watomsk choices; the six added in 3.0 get their own overlays in the same visual style.
 
 | System | Choices |
-|---|---|
-| Game Boy Advance | OFF, GBA CLASSIC, GBA, GBA SP, GBA ALT |
-| Game Boy Color | OFF, SLOT., COLOR |
-| Game Boy | OFF, SLOT., GAME BOY, POCKET |
+| --- | --- |
+| GBA | OFF, GBA CLASSIC, GBA, GBA SP, GBA ALT |
+| GBC | OFF, SLOT., COLOR |
+| GB | OFF, SLOT., GAME BOY, POCKET |
 | NES | OFF, NES, NES SILVER |
 | Super Nintendo | OFF, SNES, SNES ALT, SNES SILVER, SNES SILVER ALT |
 | Mega Drive | OFF, GENESIS CLASSIC, GENESIS, MEGA DRIVE |
+| Master System | OFF, MASTER SYSTEM |
+| Game Gear | OFF, GAME GEAR |
+| Neo Geo Pocket/Color | OFF, AUTO, NEO GEO POCKET, NEO GEO POCKET COLOR |
+| WonderSwan/Color | OFF, AUTO, WONDERSWAN, WONDERSWAN COLOR |
+| Lynx | OFF, LYNX, LYNX GOLD |
+| Pokémon mini | OFF, POKÉMON MINI |
 
-The row only appears when your screen leaves room beside the picture.
+AUTO on Neo Geo Pocket and WonderSwan picks the Color or monochrome overlay depending on the cartridge. These overlays are slot.'s own artwork; the earlier console designs continue to use Watomsk's overlays.
 
 ## LCD Effect
 
@@ -69,6 +68,10 @@ Game Boy, Game Boy Color and Game Boy Advance. Matt Akins' effects, adapted with
 | **Off** | No effect (default). |
 | **Pixel Transparency** | The screen's backing shows through the pixels, as on the original LCD. |
 | **Sunlight Shimmer** | Pixel Transparency with a light reflection that moves as you tilt the handheld. |
+
+## New 3.0 screen and core options
+
+WonderSwan defaults to **Mix** Frame Blending to better match its LCD persistence (other systems retain Off by default). NES has **Hide Side Bars** (OFF by default, equal left/right cropping); Master System has **Hide Left Bar** (OFF by default). On narrow screens, 256-pixel Master System/Mega Drive games can use 8:7 as explained above. See [[Settings]] for FM audio, language, palettes, sprite limits and the Pokémon mini core's LCD choices.
 
 ## Frame Blending
 

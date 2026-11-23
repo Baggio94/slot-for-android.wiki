@@ -16,22 +16,25 @@ The defaults below are those of a new installation. When you update from an olde
 ## Library
 
 | Row | What it does |
-|---|---|
-| **Choose slot. Folder** | Where slot. keeps its own data. Shows **INTERNAL STORAGE** or **SD CARD** once chosen. See [slot. Folder](slot.-Folder). |
-| **Choose ROM Folder** | Your parent ROM folder, not a system's folder. See [Getting Started](Getting-Started#add-your-games). |
-| **Choose BIOS Folder** | A folder with `gba_bios.bin`, `gbc_bios.bin` or `gb_bios.bin`. Optional. |
-| **Saves & States** | Opens the Saves & States page (below). |
-| **RomM Server** | Download games from your own RomM server. See [RomM](RomM). |
-| **Refresh Library** | Scans the ROM folder again, after you add or remove games outside slot. |
+| --- | --- |
+| Choose slot. Folder | Pick internal storage or an SD-card folder for portable slot. data. See [[slot. Folder|slot.-Folder]]. |
+| Choose ROM Folder | Select the one parent folder containing all system ROM folders. |
+| Choose BIOS Folder | Import recognized GB/GBC/GBA, Lynx, Game Gear, Master System, Mega Drive and Pokémon mini firmware. See [[Getting Started]]. |
+| Saves & States | Opens the save and state settings below. |
+| RomM Server | Connect, browse and download your own games. See [[RomM]]. |
+| Refresh Library | Rescan the ROM folder. |
 
 ### Saves & States
 
 | Row | Values | Default | What it does |
-|---|---|---|---|
-| **Choose Save Folder** | | | Where in-game saves are written. |
-| **Choose Save State Folder** | | | Where save states are written. |
-| **Share Core Saves** | ON, OFF | OFF | A game keeps the same in-game save when you switch it to its other core. See [Cores & Saves](Cores-and-Saves#share-core-saves). |
-| **Sync Saves with RomM** | ON, OFF | OFF | Sends your in-game saves to your RomM server and brings back the newer one. Shows **OFF** until RomM is connected. See [RomM](RomM#sync-saves). |
+| --- | --- | --- | --- |
+| Choose Save Folder | Folder | Internal | In-game saves; can use RetroArch's folder. |
+| Choose Save State Folder | Folder | Internal | Auto and manual states; can use RetroArch's folder. |
+| Share Core Saves | ON, OFF | OFF | Shares compatible in-game saves between cores; states are always core-specific. |
+| Sync Saves with RomM | ON, OFF | OFF | Syncs battery saves and RTC with your own server; needs RomM sign-in. |
+| **Sync States with RomM** | ON, OFF | OFF | Syncs a game's **automatic resume state** (and picture) for the same core. Requires Sync Saves with RomM to be ON. |
+
+For conflict prompts, newer saves and deletion behavior, see [[Cores & Saves|Cores-and-Saves]] and [[RomM]].
 
 ## Settings menu
 
@@ -75,24 +78,44 @@ Under 15 % and not charging, the battery turns red. Under 10 %, a small red batt
 
 ### Systems
 
-One page per system: Game Boy Advance, Game Boy Color, Game Boy, NES, Super Nintendo, Mega Drive. These are the defaults for every game of the system. A game can have its own values, set from its [Game Menu](Game-Menu#settings-for-this-game).
-
-Some rows only appear when they can change something on your screen. For example, the Game Boy Advance has no Screen Size or Bezel row on the KONKR Pocket Advance, because the GBA picture already fills its screen.
+There are **12 system pages**: Game Boy Advance, Game Boy Color, Game Boy, NES, Super Nintendo, Mega Drive, Master System, Game Gear, Neo Geo Pocket, WonderSwan, Lynx and Pokémon mini. New system choices use the same left/right and A navigation as the original pages. These are system defaults; many also have per-game overrides in the Game Menu.
 
 | Setting | Systems | What it does |
-|---|---|---|
-| **Default Core** | All | The core new games of this system use. See [Cores & Saves](Cores-and-Saves). |
-| **Screen Size** | All, when the screen shape differs from the system's | **Integer**, **Original Ratio** or **Stretch**. Default: Original Ratio (Integer for NES and Super Nintendo on screens narrower than 4:3). |
-| **GBA Shader**, **GBC Shader**, **GB Shader**, **Shader** | All | The shader drawn over the picture. Default: LCD3x on the Game Boys, zfast-crt on the home consoles. |
-| **Color Correction** | GBA, GBC | **ON** / **OFF** (default **OFF**). Adjusts the colours to look like the original screen. |
-| **GB Palette** | Game Boy | **ON** / **OFF** (default **ON**). Colours Game Boy games with a palette. **SELECT + L2 / R2** change the palette in game. |
-| **Bezel** | All, when there is room beside the picture | An overlay around the picture: the slot. bezel or one of [Watomsk](https://github.com/Watomsk/Overlays)'s designs. |
-| **LCD Effect** | GBA, GBC, GB | **Off**, **Pixel Transparency**, **Sunlight Shimmer** (default **Off**). |
-| **Dither Blending** | Mega Drive | **ON** / **OFF** (default **OFF**). |
-| **Frame Blending** | All | **Off**, **Mix**, **Ghosting** (default **Off**). |
-| **Controls** | All | The system's button layout. See [Controls & Hotkeys](Controls-and-Hotkeys#controls-per-system-and-per-game). |
+| --- | --- | --- |
+| Default Core | Systems with two cores | Picks the default; an individual cartridge can use another core via SELECT on the shelf. WonderSwan and Pokémon mini have one core only. |
+| Screen Size | Where applicable | Integer, Original Ratio, Stretch. NES/SNES and selected 256-wide Master System/Mega Drive games use 8:7 on narrow screens. |
+| Shader | All | CRT effects for home consoles; LCD shaders for handhelds; Pokémon mini has Off/Sharp Bilinear and core-native LCD settings. |
+| Color Correction | GBA, GBC | Original-screen colour adjustment. |
+| GB Palette | Game Boy | Selects a Game Boy palette. |
+| Bezel | All, where space permits | System-specific overlays, including native-looking ones for all six new systems. Neo Geo Pocket and WonderSwan AUTO choose the colour or monochrome overlay from the game. |
+| LCD Effect | GBA, GBC, GB | Pixel Transparency, Sunlight Shimmer or Off. |
+| Dither Blending | Mega Drive | TV-like blending of dither patterns. |
+| Frame Blending | All | Off, Mix, Ghosting; WonderSwan defaults to **Mix**. |
+| Controls | All | Console-specific mapping, including WonderSwan's rotated games. |
 
-Every value is explained in [Screen, Shaders & Effects](Screen-Shaders-and-Effects).
+**Other system-specific options in 3.0:**
+
+| System | Option | Values / default |
+| --- | --- | --- |
+| NES | Hide Side Bars | ON / **OFF**. Crops 8 columns on both left and right; OFF on fresh installs, saved choices are preserved. |
+| NES | Audio Filter | ON / **OFF**. Low-pass filter for FCEUmm or Nestopia. |
+| Mega Drive | FM Sound | **MAME** / Nuked YM2612 (Genesis Plus GX only). |
+| Master System | No Sprite Limit | ON / **OFF**. |
+| Master System | Hide Left Bar | ON / **OFF**, preserving existing preferences on upgrade. |
+| Master System | FM Sound | **AUTO** / OFF (YM2413). |
+| Game Gear | No Sprite Limit | ON / **OFF**. |
+| Neo Geo Pocket | Language | **English** / Japanese. |
+| WonderSwan | Language | **English** / Japanese. |
+| WonderSwan | Palette | **Default**, WonderSwan, WonderSwan Color, SwanCrystal (for monochrome games). |
+| WonderSwan | Audio Filter | ON / **OFF**. |
+| Pokémon mini | LCD Filter | **Dot Matrix**, Scanlines, None. |
+| Pokémon mini | LCD Mode | **Analog**, 3 shades, 2 shades. |
+| Pokémon mini | Palette | **Default**, Old, Monochrome, Green, Red, Blue, Sepia. |
+| Pokémon mini | Screen Shake | **ON** / OFF. |
+
+The Pokémon mini LCD options are drawn by the PokeMini core, rather than an external shader. WonderSwan games that are played vertically rotate with their control mapping. On typical 60 Hz displays, Pokémon mini and WonderSwan can run with the core's 60 Hz adaptation instead of forcing their native, different refresh rate; Lynx remains unchanged.
+
+The original system options and shader lists are detailed in [[Screen, Shaders & Effects|Screen-Shaders-and-Effects]].
 
 ### Gameplay
 

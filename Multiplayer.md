@@ -4,14 +4,19 @@ slot. can link two Android handhelds, on the same Wi-Fi (**LAN**) or over the In
 
 ## What's supported
 
-| Core | Mode |
-|---|---|
-| **mGBA** | Link Cable for Game Boy Advance, Game Boy and Game Boy Color games. The two handhelds can use different BIOS files, or none. |
-| **gpSP** | Link Cable and Wireless Adapter for Game Boy Advance games, including Pokémon trading. When a game supports both, **SELECT** on the Multiplayer screen switches between them. |
-| **Gambatte** | Link Cable for Game Boy and Game Boy Color games. LAN only for now. |
-| **NES, Super Nintendo, Mega Drive** | Two-player netplay: player 1 on the handheld that hosts, player 2 on the one that joins. On Super Nintendo, use Snes9x. |
+| System / core | Mode |
+| --- | --- |
+| GBA / mGBA | Link Cable; both players may have different BIOS files or none. |
+| GBA / gpSP | Link Cable or Wireless Adapter for supported games, including compatible Pokémon trades. |
+| GB/GBC / mGBA | Link Cable. |
+| GB/GBC / Gambatte | Link Cable on LAN. |
+| NES / FCEUmm or Nestopia | Two-player netplay. |
+| Super Nintendo / Snes9x | Two-player netplay; bsnes is not supported. |
+| Mega Drive / Genesis Plus GX or PicoDrive | Two-player netplay. |
+| **Master System / Genesis Plus GX** | **Two-player netplay**; Gearsystem has no netplay. |
+| Game Gear, Neo Geo Pocket/Color, WonderSwan/Color, Lynx, Pokémon mini | No slot. multiplayer in 3.0. |
 
-Support depends on the game, the core and the connection mode.
+Support depends on the game, core and connection mode; both devices should use the same core and game.
 
 ## Connect
 

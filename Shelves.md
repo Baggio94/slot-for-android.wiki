@@ -4,22 +4,28 @@ Your games are shown as cartridges, one shelf per system.
 
 ## The shelves
 
-**L1 / R1** move between the shelves, in this order:
+L1 / R1 move between shelves, skipping systems without any games:
 
-- Game Boy Advance
-- Game Boy
-- Game Boy Color
-- NES
-- Super Nintendo
-- Mega Drive
-- **Recents**: the games you played last. Shown when **Settings → Interface → Recents** is on.
-- **Favorites**: the games you marked with **Y**, from every system.
+1. Game Boy Advance
+2. Game Boy
+3. Game Boy Color
+4. NES / Famicom
+5. Super Nintendo
+6. Mega Drive / Genesis
+7. Master System
+8. Game Gear
+9. Neo Geo Pocket / Color (shared shelf)
+10. WonderSwan / Color (shared shelf)
+11. Atari Lynx
+12. Pokémon mini
+13. Recents (when enabled in **Settings → Interface**)
+14. Favorites
 
-A shelf with no games is skipped.
+Every new system has its own cartridge model, label and slot bar. The colour/clear/glitter finishes in [[Cart Studio|Cart-Studio]] work with the new moulds. The theme's Default wallpapers include a mosaic for each supported shelf.
 
 ### Game Boy Advance Video
 
-Game Boy Advance Video cartridges have their own shelf, behind the GBA shelf. On the GBA shelf, press **L2** or **R2** to switch to it, and again to come back. Their screen options are explained in [Screen, Shaders & Effects](Screen-Shaders-and-Effects#game-boy-advance-video).
+GBA Video cartridges have a separate shelf, reached from the GBA shelf with L2 or R2. See [[Screen, Shaders & Effects|Screen-Shaders-and-Effects]] for their video options.
 
 ## Browsing
 

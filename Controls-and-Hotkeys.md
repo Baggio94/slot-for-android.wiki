@@ -11,18 +11,18 @@ Unlike the original slot., this port uses **START** for the main menu and **SELE
 ## On the shelf
 
 | Button | Action |
-|---|---|
-| ← / → | Browse cartridges |
-| ↑ / ↓ | Jump to the next or previous letter |
-| L1 / R1 | Change shelf: GBA, GB, GBC, NES, SNES, Mega Drive, Recents, Favorites |
-| slot. cap / A | Insert the cartridge and resume |
-| Hold slot. cap / A | Start the game fresh, without its auto save state |
-| Y | Add or remove a favorite |
-| X | Open the cartridge in [Cart Studio](Cart-Studio) |
-| L2 / R2 | On the GBA shelf: switch to the Game Boy Advance Video shelf and back |
-| Hold L2 + R2 | Delete the game (saves and save states are kept) |
-| SELECT | Choose the core for this game |
-| START | Open the main menu |
+| --- | --- |
+| ← / → | Browse cartridges. |
+| ↑ / ↓ | Jump to the next/previous letter. |
+| L1 / R1 | Change among the 12 system shelves, Recents and Favorites. |
+| slot. cap / A | Insert cartridge and resume. |
+| Hold slot. cap / A | Start without the automatic resume state. |
+| Y | Add/remove favorite. |
+| X | Open [[Cart Studio|Cart-Studio]]. |
+| L2 / R2 | On the GBA shelf, switch to GBA Video and back. |
+| Hold L2 + R2 | Delete a game (saves/states kept). |
+| SELECT | Choose a different emulation core, where available. |
+| START | Open the main menu. |
 
 ## In game
 
@@ -50,6 +50,21 @@ These are the default shortcuts. All of them, except the ones marked as fixed, c
 | Hold X / Y | Turbo A / B, when X / Y is set to Turbo A / B |
 | L1 / R1 | Bigger / smaller screen on GB, GBC and NES, when L1 / R1 is set to Screen Size |
 
+### Controls of the 3.0 systems
+
+The Controls page under each system maps the actual console buttons, not just generic Android A/B. Defaults:
+
+| System | Default mapping notes |
+| --- | --- |
+| Master System | 1 = B, 2 = A, Pause = START. |
+| Game Gear | 1 = B, 2 = A, START = START. |
+| Neo Geo Pocket | A = B, B = A, Option = START. |
+| WonderSwan | X-pad on D-pad, Y-pad on X/Y and shoulders, plus A/B/START. Upright games automatically rotate the on-screen mapping. |
+| Lynx | A/B, Option 1 = L1, Option 2 = R1, Pause = START; upright games rotate automatically. |
+| Pokémon mini | A/B, C = R1, Shake = L1; Power has no button assigned by default, but can be mapped. |
+
+Core-specific options (No Sprite Limit, language, palette, LCD, etc.) are found in [[Settings]] and are separate from controller mapping.
+
 ## Save State Switcher
 
 Double-tap the slot. cap while playing.
@@ -72,7 +87,7 @@ Open **START → Settings → Controls**.
 
 ### Port 1 and Port 2
 
-Each port is one player. Port 2 is player 2 on NES, Super Nintendo and Mega Drive. A second controller lets two players share one handheld on these systems.
+Each port is one player. Port 2 is player 2 on NES, Super Nintendo, Mega Drive and Master System when multiplayer is supported. A second controller lets two players share one handheld on these systems.
 
 - **Controller**: the controller for this port. Press **A** and then any button on the controller you want, or change it with left / right.
 - **Up, Down, Left, Right, A, B, X, Y, L1, R1, L2, R2, L3, R3, SELECT, START**: which physical key sends each button. Press **A**, then the key. **Y** clears a button. Up, Down and A can't be left without a key, so you can always use the menus.

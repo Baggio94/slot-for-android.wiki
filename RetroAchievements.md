@@ -1,8 +1,8 @@
 # RetroAchievements
 
-slot. supports [RetroAchievements](https://retroachievements.org/) on Game Boy Advance, Game Boy, Game Boy Color, NES, Super Nintendo and Mega Drive. On Super Nintendo, achievements need the Snes9x core (bsnes doesn't support them). Colourised Game Boy hacks (DX) play the original Game Boy game's achievements.
+slot. uses [RetroAchievements](https://retroachievements.org/) with the supported game/core combinations for Game Boy Advance, Game Boy, Game Boy Color, NES, Super Nintendo, Mega Drive, **Master System, Game Gear, Neo Geo Pocket/Color, WonderSwan/Color, Lynx and Pokémon mini**. A system being listed does not guarantee that every ROM or every core exposes usable achievement memory. **On Super Nintendo, use Snes9x**: bsnes does not provide achievements in slot.
 
-You can earn achievements without Wi-Fi: slot. prepares your library while you're online, then records unlocks offline and sends them when you're back online.
+Once a compatible game's achievement data has been prepared while online, slot. can record supported unlocks offline and sync them on reconnect. The recognized ROM version, game set and core's memory support still matter.
 
 ## Set up
 
@@ -27,4 +27,3 @@ Achievements need ROMs that RetroAchievements recognises, and one online prepara
 | START | Refresh |
 | X | Sign out |
 | B | Back |
-

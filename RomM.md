@@ -25,15 +25,24 @@ Games already on your shelves are marked **ON SHELF**. Downloaded games go into 
 
 ## Sync saves
 
-Turn on **START → Library → Saves & States → Sync Saves with RomM**.
+Enable **START → Library → Saves & States → Sync Saves with RomM**. With this on:
 
-- After each save, slot. sends the game's in-game save (and its clock, for games that have one) to RomM.
-- When you start a game, slot. brings back RomM's save if it's newer. If both changed, slot. asks **KEEP THIS ONE** or **USE ROMM'S**. The other one is kept.
-- If the save was deleted on another handheld, slot. asks **DELETE IT** or **KEEP IT**.
-- With **Share Core Saves**, mGBA and gpSP share one save on RomM too.
-- Save states stay on the handheld.
-- If the server can't be reached, the game starts after 2 seconds at most, with this handheld's save.
+- After saving, slot. uploads compatible in-game saves and real-time-clock data to RomM.
+- Before starting a game, slot. checks whether RomM has a newer save. If this handheld and the server both changed, you choose which to keep; the other copy is backed up.
+- If a save was deleted on another handheld, slot. asks whether to delete the local copy or put it back.
+- With Share Core Saves, compatible mGBA/gpSP saves can follow you too.
+- If RomM is unreachable, the game continues using the handheld's files; launching does not wait indefinitely.
+
+### Sync save states (3.0)
+
+Enable **Sync States with RomM** on the same **Saves & States** page. It is available only while **Sync Saves with RomM** is ON. This feature syncs the game's **automatic resume state** (`.state.auto`) and its image after Save & Eject, and can download the newer state before the next launch.
+
+A state belongs to its exact emulation core: for example, mGBA and gpSP states are not interchangeable. If both handheld and server changed, slot. asks which state to use and protects the other. It will not resume an older state over a newer in-game save. Manual Polaroid state slots are **not** synced through this RomM feature; use the slot. folder, RetroArch folders or Syncthing for them.
+
+After actual uploads have finished, a single top-right indicator reports **SAVE SYNCED**, **STATE SYNCED**, or **SAVE + STATE SYNCED**. A skipped, unchanged, deferred or failed transfer does not show a false success confirmation.
 
 ## BIOS
 
-If slot. has no Game Boy, Game Boy Color or Game Boy Advance BIOS, it gets them from your RomM server with your games.
+During a RomM game download, slot. can download **missing** BIOS files automatically **only for Game Boy, Game Boy Color, Game Boy Advance and Atari Lynx**. It does not replace existing BIOS files. Other firmware (Game Gear `bios.gg`, Master System `bios_U/E/J.sms`, Mega Drive `bios_MD.bin`, Pokémon mini `bios.min`) must be imported manually through **START → Library → Choose BIOS Folder**.
+
+For Lynx, **Beetle Lynx** requires `lynxboot.img`, while **Handy** does not. Adding new systems does not change the Game Gear boot-screen settings of Gearsystem or Genesis Plus GX.

@@ -15,37 +15,40 @@ slot. was first made for the KONKR Pocket Advance and adapts to other handhelds:
 
 ## Add your games
 
-1. Press **START** to open the main menu.
-2. Open **Library → Choose ROM Folder** and pick your parent ROM folder.
-3. Your cartridges appear on their shelves. Pick one and press **A**.
+1. Press START on the shelf and open **Library → Choose ROM Folder**.
+2. Select your **parent ROM folder** (not an individual console subfolder).
+3. Your cartridges appear on their shelves. Pick one and press A to insert it. Labels are fetched automatically while you are online; you can change them in [[Cart Studio|Cart-Studio]].
 
-slot. reads these files: `.gba`, `.gb`, `.gbc`, `.nes`, `.fc`, `.unf`, `.unif`, `.sfc`, `.smc`, `.md`, `.gen`, `.smd`, `.bin`, and `.zip` archives that hold one game each.
+**Supported cartridge formats (3.0):**
 
-You can keep all your games directly in that folder, or in one subfolder per system as ES-DE does:
+| System | Files |
+| --- | --- |
+| Game Boy Advance | `.gba` |
+| Game Boy / Color | `.gb`, `.gbc` (game header determines the shelf) |
+| NES / Famicom | `.nes`, `.fc`, `.unf`, `.unif` |
+| Super Nintendo | `.sfc`, `.smc` |
+| Mega Drive | `.md`, `.gen`, `.smd`, `.bin` (with a SEGA ROM header) |
+| Master System | `.sms` |
+| Game Gear | `.gg` |
+| Neo Geo Pocket / Color | `.ngp`, `.ngc`, `.ngpc` |
+| WonderSwan / Color | `.ws`, `.wsc` |
+| Atari Lynx | `.lnx`, `.lyx` |
+| Pokémon mini | `.min` |
 
-```
-ROMs/          <- choose this folder
-├── gba/
-├── gb/
-├── gbc/
-├── nes/
-├── snes/
-└── megadrive/
-```
+`.zip` archives containing one supported game are also recognized. You can keep games directly in the chosen folder or use ES-DE-style subfolders, for example `gba/`, `gb/`, `gbc/`, `nes/`, `snes/`, `megadrive/`, `mastersystem/`, `gamegear/`, `ngp/`, `wonderswan/`, `atarilynx/`, `pokemini/`. The first matching name is used if a folder is created by RomM.
 
-> Choose the parent folder, not a system's folder: slot. keeps only one ROM folder.
-
-Labels are downloaded automatically while you are online. See [Cart Studio](Cart-Studio) to change them.
+> Choose the parent folder: slot. uses one ROM folder for all its shelves.
 
 ## Optional folders
 
-In **START → Library** you can also choose:
+In **START → Library**, you can also choose:
 
-- **Choose slot. Folder**: where slot. keeps its own data (saves, states, labels, settings), so you can back it up or take it to another handheld. See [slot. Folder](slot.-Folder).
-- **Choose BIOS Folder**: a folder with `gba_bios.bin`, `gbc_bios.bin` or `gb_bios.bin`. slot. copies the valid files it finds. Games run without a BIOS. With [RomM](RomM), slot. can also get them from your server.
-- **Saves & States → Choose Save Folder** and **Choose Save State Folder**: where in-game saves and save states are written, for example RetroArch's.
+- **Choose slot. Folder:** stores slot.'s saves, states, labels, Cart Studio edits and portable settings on internal or SD storage. See [[slot. Folder|slot.-Folder]].
+- **Choose BIOS Folder:** imports recognized firmware files from a folder of your choice. Supported names: `gba_bios.bin`, `gb_bios.bin`, `gbc_bios.bin`, `lynxboot.img`, `bios.gg`, `bios_U.sms`, `bios_E.sms`, `bios_J.sms`, `bios_MD.bin`, `bios.min`. Only use BIOS files that you are entitled to use. Most systems and cores can start without one; **Beetle Lynx requires `lynxboot.img`**, whereas Handy does not.
+- **Saves & States → Choose Save Folder / Choose Save State Folder:** choose external save and state directories, including RetroArch's.
+- **Saves & States → Sync Saves with RomM / Sync States with RomM:** optional sync with your server. State sync requires save sync and uses the **same core** on both devices. See [[RomM]].
 
-If you also use RetroArch, you can point these folders to RetroArch's. See [Cores & Saves](Cores-and-Saves).
+When downloading games through RomM, slot. fetches a missing BIOS automatically **only for GB, GBC, GBA and Lynx**. Other BIOS must be imported manually; existing firmware is not replaced.
 
 ## Update slot.
 
