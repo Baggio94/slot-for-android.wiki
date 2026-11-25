@@ -48,7 +48,7 @@ In **START → Library**, you can also choose:
 - **Saves & States → Choose Save Folder / Choose Save State Folder:** choose external save and state directories, including RetroArch's.
 - **Saves & States → Sync Saves with RomM / Sync States with RomM:** optional sync with your server. State sync requires save sync and uses the **same core** on both devices. See [[RomM]].
 
-When downloading games through RomM, slot. fetches a missing BIOS automatically **only for GB, GBC, GBA and Lynx**. Other BIOS must be imported manually; existing firmware is not replaced.
+slot. doesn't ask for a BIOS folder on the first launch: choose one any time in **START → Library**. When downloading games through RomM, slot. fetches a missing BIOS automatically for every supported system; existing firmware is not replaced.
 
 ## Update slot.
 

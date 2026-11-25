@@ -43,6 +43,6 @@ After actual uploads have finished, a single top-right indicator reports **SAVE 
 
 ## BIOS
 
-During a RomM game download, slot. can download **missing** BIOS files automatically **only for Game Boy, Game Boy Color, Game Boy Advance and Atari Lynx**. It does not replace existing BIOS files. Other firmware (Game Gear `bios.gg`, Master System `bios_U/E/J.sms`, Mega Drive `bios_MD.bin`, Pokémon mini `bios.min`) must be imported manually through **START → Library → Choose BIOS Folder**.
+During a RomM game download, slot. downloads **missing** BIOS files automatically for every supported system. It never replaces existing BIOS files. You can also import them through **START → Library → Choose BIOS Folder**.
 
 For Lynx, **Beetle Lynx** requires `lynxboot.img`, while **Handy** does not. Adding new systems does not change the Game Gear boot-screen settings of Gearsystem or Genesis Plus GX.

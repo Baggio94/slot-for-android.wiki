@@ -16,6 +16,10 @@ NES and Super Nintendo on narrow displays (square and near-square) use square pi
 
 Game Gear uses square 160×144 pixels (**10:9**); Neo Geo Pocket uses 160×152, WonderSwan is 224×144 or 144×224 for vertical games, Lynx 160×102 and Pokémon mini 96×64. A WonderSwan game's upright orientation and controls are handled automatically.
 
+On a new installation, NES, Super Nintendo, Mega Drive and Master System games start in **Integer** when the next whole scale fits your screen, cutting at most 8 pixels per edge (the part a TV hid); otherwise in **Original Ratio**. slot. decides for each game's own picture when it starts. A screen size you choose for a game, or for a system in **Settings → Systems**, always comes first. Integer cuts at most 4 pixels per edge on handheld systems. When Integer and Original Ratio give the same picture, the menus show one choice.
+
+Side overlays frame the Integer picture when there is room around it, and step aside when there isn't.
+
 In-game **SELECT + Up/Down** changes Screen Size. Rows disappear when the system already fills a handheld's native shape (for example GBA on 3:2).
 
 ## Shaders
@@ -61,7 +65,7 @@ AUTO on Neo Geo Pocket and WonderSwan picks the Color or monochrome overlay depe
 
 ## LCD Effect
 
-Game Boy, Game Boy Color and Game Boy Advance. Matt Akins' effects, adapted with his permission.
+Game Boy, Game Boy Color, Game Boy Advance, Game Gear, Neo Geo Pocket/Color, WonderSwan/Color and Atari Lynx, per system and per game. Matt Akins' effects, adapted with his permission.
 
 | Value | What it does |
 |---|---|

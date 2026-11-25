@@ -39,7 +39,7 @@ The easiest way is an SD card:
 1. On the first handheld, choose a slot. folder on the **SD CARD**.
 2. Before you take the card out, eject it in Android: **Settings → Storage → SD card → Eject**. Taking it out without ejecting can damage the card.
 3. Put the card in the other handheld.
-4. In slot., open **START → Library → Choose slot. Folder → SD CARD** and pick the same `slot` folder.
+4. In slot., open **START → Library → Choose slot. Folder → SD CARD** and pick the same `slot` folder. If this handheld has no ROM or BIOS folder yet, slot. then opens the folder picker right on your ROM folder, then on your BIOS folder.
 
 If the other handheld has nothing in slot. yet, everything comes in. If it already has its own saves and settings, slot. asks:
 
@@ -50,6 +50,15 @@ If the other handheld has nothing in slot. yet, everything comes in. If it alrea
 In both cases, this handheld's data is backed up first.
 
 Your games are found again by their system and file name, so they can sit in a different folder, or on a different card, on each handheld.
+
+## What the pill says
+
+- **SYNCING 3/12**: files are coming in from your slot. folder. It only shows when something comes in and the copy takes more than a second.
+- **FOLDER UP TO DATE**: the folder was checked after you came back or refreshed the library.
+- **SD CARD READ-ONLY**, **FOLDER ACCESS DENIED**, **NOT ENOUGH SPACE**: slot. couldn't write to the folder, and says why.
+- **COPY FAILED**: another problem. **About → X** saves the log; the line starting with "Slot folder:" names the file.
+
+When you launch a game, slot. only waits for that game's own files.
 
 ## When the card is out
 

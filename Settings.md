@@ -48,6 +48,7 @@ For conflict prompts, newer saves and deletion behavior, see [[Cores & Saves|Cor
 | **Wallpaper** | | | Opens the Wallpaper page (below). |
 | **Recents** | ON, OFF | OFF | Adds the Recents shelf, with the games you played last. |
 | **Game Titles** | ON, OFF | OFF | Shows the game's name under the cartridge. A long title shrinks to fit the screen, then scrolls. |
+| **Shelves** | SCROLL, GRID | SCROLL | How the [Shelves page](Shelves#the-shelves-page) moves: side to side like the carousel, or row by row with one large cartridge per system. |
 | **Status Bar** | | | Opens the Status Bar page (below). |
 
 #### Wallpaper
@@ -88,7 +89,7 @@ There are **12 system pages**: Game Boy Advance, Game Boy Color, Game Boy, NES, 
 | Color Correction | GBA, GBC | Original-screen colour adjustment. |
 | GB Palette | Game Boy | Selects a Game Boy palette. |
 | Bezel | All, where space permits | System-specific overlays, including native-looking ones for all six new systems. Neo Geo Pocket and WonderSwan AUTO choose the colour or monochrome overlay from the game. |
-| LCD Effect | GBA, GBC, GB | Pixel Transparency, Sunlight Shimmer or Off. |
+| LCD Effect | GBA, GBC, GB, Game Gear, Neo Geo Pocket, WonderSwan, Lynx | Pixel Transparency, Sunlight Shimmer or Off. |
 | Dither Blending | Mega Drive | TV-like blending of dither patterns. |
 | Frame Blending | All | Off, Mix, Ghosting; WonderSwan defaults to **Mix**. |
 | Controls | All | Console-specific mapping, including WonderSwan's rotated games. |
@@ -126,7 +127,7 @@ These values apply to every game. A game can have its own, set from its Game Men
 | **Fast Forward** | OFF, 2×, 3×, 4×, 6×, MAX | 3× | Speed while **R2** is held. MAX runs as fast as the handheld can. OFF disables fast-forward. |
 | **Fast Forward Sound** | ON, OFF | ON | Plays the sound during fast-forward. |
 | **Rewind** | OFF, 1×, 2×, 3×, 5× | 3× | Speed while **L2** is held. OFF disables rewind. |
-| **Rumble** | ON, OFF | ON | Vibration in games that support it. |
+| **Rumble** | OFF, LOW, MEDIUM, HIGH, MAX | HIGH | Vibration in games that support it, at the strength you choose. |
 | **Auto Save on Eject** | ON, OFF | ON | Writes a save state when you eject, and resumes from it the next time you insert the cartridge. Your in-game save is written either way. |
 
 ### Emulation
@@ -143,7 +144,7 @@ In a game's Emulation page, Boktai games add **Sun** and motion games add **Sens
 
 ### Controls
 
-**Port 1**, **Port 2**, **Hotkeys**, **Touchscreen** (on handhelds with a touchscreen) and **Reset to Default**. See [Controls & Hotkeys](Controls-and-Hotkeys#changing-the-controls).
+**Port 1**, **Port 2**, **Hotkeys**, **Swap Menu A/B** (swaps A and B in slot.'s menus and pages, not in games), **Touchscreen** (on handhelds with a touchscreen) and **Reset to Default**. See [Controls & Hotkeys](Controls-and-Hotkeys#changing-the-controls).
 
 ## About
 

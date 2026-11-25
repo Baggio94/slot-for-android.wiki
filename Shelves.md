@@ -41,6 +41,19 @@ On a touchscreen (**Settings → Controls → Touchscreen**):
 - Push the middle cartridge up to choose its core, then tap a chip.
 - Hold a cartridge to open it in Cart Studio.
 
+## The Shelves page
+
+With many systems, L1 / R1 can take a while to reach a shelf. Press **B** on the cartridge carousel to see all your systems at once. Each tile shows the system's cartridges, the one you last chose in front, and its number of games. **Recents** and **Favorites** come first, with their sign in the corner. With only a few systems, the tiles grow to fill the screen. The page opens on the shelf you were on.
+
+- **D-pad** moves to the nearest tile that way; **L1 / R1** to the previous or next one.
+- **A** opens the shelf; **B** goes back.
+- On a touchscreen: tap a tile to open it, swipe to scroll.
+
+Choose how the page moves in **Settings → Interface → Shelves**:
+
+- **Scroll** (default): the tiles glide from side to side, like the carousel. Hold a direction to go faster, or swipe and let go.
+- **Grid**: the tiles go row by row, with one large cartridge per system.
+
 ## Playing
 
 - **A** or the **slot. cap** inserts the cartridge. If the game was ejected with a save state (see **Auto Save on Eject** in [Settings](Settings#gameplay)), it resumes where you left it.

@@ -9,7 +9,7 @@ Once a compatible game's achievement data has been prepared while online, slot. 
 1. Open **START → RetroAchievements** and sign in with your RetroAchievements account.
 2. Stay on Wi-Fi while slot. prepares your library: it finds which games have achievements and downloads their data and badges.
 3. Play. Once a game is prepared, it doesn't need a connection.
-4. Connect to Wi-Fi from time to time: offline unlocks are sent automatically.
+4. Connect to Wi-Fi from time to time: offline unlocks are sent automatically. Achievements you earn online are sent at once, even while slot. is preparing your library.
 
 Achievements need ROMs that RetroAchievements recognises, and one online preparation per game.
 

@@ -1,7 +1,7 @@
 # slot. for Android guide
 
 
-slot. for Android is a cartridge-first playshell for Android handhelds. Pick a cartridge from a shelf, insert it, play, then eject it. This guide documents **version 3.0**.
+slot. for Android is a cartridge-first playshell for Android handhelds. Pick a cartridge from a shelf, insert it, play, then eject it. This guide documents **version 3.1**.
 
 ## Start here
 

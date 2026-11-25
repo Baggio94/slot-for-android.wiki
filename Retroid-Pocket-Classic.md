@@ -25,6 +25,7 @@ Outside slot., it's Android's Back key.
 The Retroid Pocket Classic's 1240 × 1080 screen is nearly square. On it:
 
 - NES and Super Nintendo show at **8:7** at Original Ratio, the shape of the original consoles' picture. FCEUmm and Nestopia hide 8 lines at the top and bottom, as on a TV.
+- NES, Super Nintendo and Master System start in **Integer**, Mega Drive in **Original Ratio**.
 - **Frame Pacing** is on **Responsive** on a new installation, so every shader keeps up.
 - Menus use short forms where a value has no room.
 

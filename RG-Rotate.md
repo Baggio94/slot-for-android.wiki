@@ -41,3 +41,9 @@ When you close the screen, slot. shows a cover. Set it in **START â†’ Settings â
 | **Sleep When Closed** | ON, OFF | OFF | Lets slot. put the RG Rotate to sleep. Android asks for permission once. Shows **NEEDS SWIPE LOCK** when no lock screen is set. |
 
 When you open the screen, you're back in your game, or on the cart the cover showed.
+
+Long titles scroll on the cover.
+
+## Screen
+
+NES, Super Nintendo and Master System start in **Integer**, Mega Drive in **Original Ratio**. See [Screen, Shaders & Effects](Screen-Shaders-and-Effects#screen-size).
