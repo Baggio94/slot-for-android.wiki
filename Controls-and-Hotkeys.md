@@ -15,6 +15,7 @@ Unlike the original slot., this port uses **START** for the main menu and **SELE
 | ← / → | Browse cartridges. |
 | ↑ / ↓ | Jump to the next/previous letter. |
 | L1 / R1 | Change among the 12 system shelves, Recents and Favorites. |
+| B | Open the [[Shelves page|Shelves#the-shelves-page]]: all your systems at once. |
 | slot. cap / A | Insert cartridge and resume. |
 | Hold slot. cap / A | Start without the automatic resume state. |
 | Y | Add/remove favorite. |
