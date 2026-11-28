@@ -19,7 +19,7 @@ slot. was first made for the KONKR Pocket Advance and adapts to other handhelds:
 2. Select your **parent ROM folder** (not an individual console subfolder).
 3. Your cartridges appear on their shelves. Pick one and press A to insert it. Labels are fetched automatically while you are online; you can change them in [[Cart Studio|Cart-Studio]].
 
-**Supported cartridge formats (3.0):**
+**Supported cartridge formats (3.2):**
 
 | System | Files |
 | --- | --- |
@@ -34,8 +34,11 @@ slot. was first made for the KONKR Pocket Advance and adapts to other handhelds:
 | WonderSwan / Color | `.ws`, `.wsc` |
 | Atari Lynx | `.lnx`, `.lyx` |
 | Pokémon mini | `.min` |
+| PICO-8 | `.p8`, `.p8.png` |
+| Neo Geo | `.zip` sets (FinalBurn Neo), `.neo` (Geolith) |
+| PC Engine / TurboGrafx-16 | `.pce`, `.sgx` (SuperGrafx) |
 
-`.zip` archives containing one supported game are also recognized. You can keep games directly in the chosen folder or use ES-DE-style subfolders, for example `gba/`, `gb/`, `gbc/`, `nes/`, `snes/`, `megadrive/`, `mastersystem/`, `gamegear/`, `ngp/`, `wonderswan/`, `atarilynx/`, `pokemini/`. The first matching name is used if a folder is created by RomM.
+`.zip` archives containing one supported game are also recognized. You can keep games directly in the chosen folder or use ES-DE-style subfolders, for example `gba/`, `gb/`, `gbc/`, `nes/`, `snes/`, `megadrive/`, `mastersystem/`, `gamegear/`, `ngp/`, `wonderswan/`, `atarilynx/`, `pokemini/`, `pico8/`, `neogeo/`, `pcengine/`, `tg16/`, `supergrafx/`. Neo Geo sets are also found in `arcade/`, `fbneo/`, `fba/` and `mame/`: there, only the sets FinalBurn Neo knows as Neo Geo games come onto the shelf, with their real titles. A `.pce` game in a `supergrafx/` folder is played as a SuperGrafx game. The first matching name is used if a folder is created by RomM.
 
 > Choose the parent folder: slot. uses one ROM folder for all its shelves.
 
@@ -44,7 +47,7 @@ slot. was first made for the KONKR Pocket Advance and adapts to other handhelds:
 In **START → Library**, you can also choose:
 
 - **Choose slot. Folder:** stores slot.'s saves, states, labels, Cart Studio edits and portable settings on internal or SD storage. See [[slot. Folder|slot.-Folder]].
-- **Choose BIOS Folder:** imports recognized firmware files from a folder of your choice. Supported names: `gba_bios.bin`, `gb_bios.bin`, `gbc_bios.bin`, `lynxboot.img`, `bios.gg`, `bios_U.sms`, `bios_E.sms`, `bios_J.sms`, `bios_MD.bin`, `bios.min`. Only use BIOS files that you are entitled to use. Most systems and cores can start without one; **Beetle Lynx requires `lynxboot.img`**, whereas Handy does not.
+- **Choose BIOS Folder:** imports recognized firmware files from a folder of your choice. Supported names: `gba_bios.bin`, `gb_bios.bin`, `gbc_bios.bin`, `lynxboot.img`, `bios.gg`, `bios_U.sms`, `bios_E.sms`, `bios_J.sms`, `bios_MD.bin`, `bios.min`, `neogeo.zip` and `aes.zip` (Neo Geo), and your own PICO-8's Raspberry Pi zip, `pico-8_…_raspi.zip` (see [[PICO-8]]). Only use BIOS files that you are entitled to use. Most systems and cores can start without one; **Beetle Lynx requires `lynxboot.img`**, whereas Handy does not. **The Neo Geo needs `neogeo.zip`**, in the BIOS folder or next to your games.
 - **Saves & States → Choose Save Folder / Choose Save State Folder:** choose external save and state directories, including RetroArch's.
 - **Saves & States → Sync Saves with RomM / Sync States with RomM:** optional sync with your server. State sync requires save sync and uses the **same core** on both devices. See [[RomM]].
 

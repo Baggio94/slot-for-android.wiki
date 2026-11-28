@@ -1,13 +1,13 @@
 # Cart Studio
 
-slot. downloads your cartridges' labels automatically while you're online, for every system, rom hacks included. They come from slot. for Android's own label collection.
+slot. downloads your cartridges' labels automatically while you're online, for every system. They come from slot. for Android's own label collection. Game Boy, Game Boy Color and Game Boy Advance ROM hacks get their own fan-made labels instead of the original game's, thanks to Ddaretrogamer, krizdingus and every label artist. Neo Geo games get the label of their set, PC Engine HuCards labels from slot.'s own art set, and PICO-8 `.p8.png` carts their own picture, with no download.
 
 Cart Studio lets you change a cartridge's label and look, directly on the handheld.
 
 
-### New cartridges in 3.0
+### New cartridges
 
-Master System, Game Gear, Neo Geo Pocket/Color, WonderSwan/Color, Atari Lynx and Pokémon mini have distinct cartridge shells, electronics, label shapes and slot bars. Cart Studio's **Colour**, **Original/Solid/Clear** and **Solid glitter/Clear glitter** finishes can be used with these new models. Where a system had different cartridge moulds, **Shape** offers the matching versions. Labels from the slot. for Android art collection follow the cartridge's label area. Original-style transparent materials and special cartridge variants keep the underlying board visible when applicable.
+Master System, Game Gear, Neo Geo Pocket/Color, WonderSwan/Color, Atari Lynx, Pokémon mini, PICO-8, Neo Geo and PC Engine have distinct cartridge shells, electronics, label shapes and slot bars. Cart Studio's **Colour**, **Original/Solid/Clear** and **Solid glitter/Clear glitter** finishes can be used with these new models. Where a system had different cartridge moulds, **Shape** offers the matching versions. Labels from the slot. for Android art collection follow the cartridge's label area. Original-style transparent materials and special cartridge variants keep the underlying board visible when applicable.
 
 ## One cartridge
 
@@ -15,7 +15,7 @@ Highlight a cartridge on the shelf and press **X**, or hold it on a touchscreen.
 
 | Row | What it does |
 |---|---|
-| **Label** | **Current**, **Real Label**, **Logo Only**, **slot. label**, **Search game…** (use another game's label, found by name) or **Picture…** (one of your own images). |
+| **Label** | **Current**, **Real Label**, **Logo Only**, **slot. label**, **Search game…** (use another game's label, found by name; a few alternative labels for official games are found this way too) or **Picture…** (one of your own images). |
 | **Background** | The colour behind a logo. |
 | **Colour** | The shell colour. Press **A** for a chart of the system's real shell colours, followed by other colours. |
 | **Finish** | **Original**, **Solid**, **Clear**, **Solid glitter** or **Clear glitter**. |

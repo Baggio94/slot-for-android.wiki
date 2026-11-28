@@ -23,6 +23,8 @@
 
 Games already on your shelves are marked **ON SHELF**. Downloaded games go into your ROM folder, in the system's folder (an existing one, or a new one named as ES-DE does), and appear on their shelf.
 
+RomM's Neo Geo platforms go to `neogeo`, PC Engine and TurboGrafx-16 to `pcengine`, SuperGrafx to `supergrafx` (so those games always play on Beetle PCE), and PICO-8 (`pico-8`, `pico` or `pico8`) to `pico8`. Neo Geo games kept in RomM's **Arcade** platform don't show yet.
+
 ## Sync saves
 
 Enable **START → Library → Saves & States → Sync Saves with RomM**. With this on:
@@ -43,6 +45,6 @@ After actual uploads have finished, a single top-right indicator reports **SAVE 
 
 ## BIOS
 
-During a RomM game download, slot. downloads **missing** BIOS files automatically for every supported system. It never replaces existing BIOS files. You can also import them through **START → Library → Choose BIOS Folder**.
+During a RomM game download, slot. downloads **missing** BIOS files automatically for every supported system, the Neo Geo's `neogeo.zip` and `aes.zip` included (up to 16 MB). It never replaces existing BIOS files. You can also import them through **START → Library → Choose BIOS Folder**.
 
 For Lynx, **Beetle Lynx** requires `lynxboot.img`, while **Handy** does not. Adding new systems does not change the Game Gear boot-screen settings of Gearsystem or Genesis Plus GX.

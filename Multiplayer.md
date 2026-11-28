@@ -14,7 +14,9 @@ slot. can link two Android handhelds, on the same Wi-Fi (**LAN**) or over the In
 | Super Nintendo / Snes9x | Two-player netplay; bsnes is not supported. |
 | Mega Drive / Genesis Plus GX or PicoDrive | Two-player netplay. |
 | **Master System / Genesis Plus GX** | **Two-player netplay**; Gearsystem has no netplay. |
-| Game Gear, Neo Geo Pocket/Color, WonderSwan/Color, Lynx, Pokémon mini | No slot. multiplayer in 3.0. |
+| Game Gear, Neo Geo Pocket/Color, WonderSwan/Color, Lynx, Pokémon mini, PICO-8 | No slot. multiplayer. |
+| Neo Geo, PC Engine | No netplay; a second controller plays player 2 on the same handheld. |
+| Pokémon games on PokéDaisy | No multiplayer: use mGBA for trades and battles. |
 
 Support depends on the game, core and connection mode; both devices should use the same core and game.
 

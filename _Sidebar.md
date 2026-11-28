@@ -21,6 +21,10 @@
 - [Special Games](Special-Games)
 - [Apps & Home Launcher](Apps-and-Home-Launcher)
 
+**Systems**
+- [PokéDaisy](PokeDaisy)
+- [PICO-8](PICO-8)
+
 **Handhelds**
 - [KONKR Pocket Advance](KONKR-Pocket-Advance)
 - [Retroid Pocket Classic](Retroid-Pocket-Classic)

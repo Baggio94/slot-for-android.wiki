@@ -28,11 +28,20 @@ A shader changes how the picture is drawn. While playing, use **SELECT + A/B** f
 
 - **Game Boy Advance:** Off, Sharp Bilinear, LCD1x, LCD3x, zfast LCD, Simpletex, Dot, LCD Grid V2, Grid V2 + GBA, AGB-001, AGS-001.
 - **Game Boy / Color:** the existing GB/GBC LCD shaders, including Dot Matrix (GB) and Dot Matrix Color (GBC).
-- **NES, Super Nintendo, Mega Drive, Master System:** Off; zfast-crt, fakelottes, crt-pi, crt-easymode, crt-hyllian, crt-aperture, GDV Trinitron, CRT Geom Deluxe, crt-royale; Super Eagle, xBR-lv2 and SABR.
-- **Game Gear, Neo Geo Pocket/Color, WonderSwan/Color and Atari Lynx:** Off, Sharp Bilinear, LCD1x, LCD3x, zfast LCD, Simpletex, Dot, LCD Grid V2.
+- **NES, Super Nintendo, Mega Drive, Master System, Neo Geo, PC Engine:** Off; zfast-crt, fakelottes, crt-pi, crt-easymode, crt-hyllian, crt-aperture, GDV Trinitron, CRT Geom Deluxe, crt-royale; Super Eagle, xBR-lv2 and SABR.
+- **Game Gear, Neo Geo Pocket/Color, WonderSwan/Color, Atari Lynx and PICO-8:** Off, Sharp Bilinear, LCD1x, LCD3x, zfast LCD, Simpletex, Dot, LCD Grid V2.
 - **Pokémon mini:** Off or Sharp Bilinear; the PokeMini core separately offers LCD Filter (Dot Matrix/Scanlines/None), LCD Mode and Palette.
 
-New-system defaults: **zfast-crt** on Master System, **LCD3x** on Game Gear, Neo Geo Pocket, WonderSwan and Lynx, **Off** on Pokémon mini. The existing GB/GBC/GBA defaults are unchanged. Some heavier CRT shaders need more GPU power.
+New-system defaults: **zfast-crt** on Master System, Neo Geo and PC Engine, **LCD3x** on Game Gear, Neo Geo Pocket, WonderSwan and Lynx, **Off** on Pokémon mini and PICO-8. Games played by [[PokéDaisy|PokeDaisy]] start with their own values. The existing GB/GBC/GBA defaults are unchanged. Some heavier CRT shaders need more GPU power.
+
+## Vignette and Curvature
+
+NES, Super Nintendo, Mega Drive, Master System, Neo Geo and PC Engine, per system and per game, over every shader. Each is one line from **−10** to **+10**, **OFF** (0) by default:
+
+| Setting | Below 0 | Above 0 |
+| --- | --- | --- |
+| **Vignette** (darker edges) | GDV Mini Ultra's vignette | crt-royale's border |
+| **Curvature** (a curved tube) | crt-pi's barrel | crt-royale's sphere |
 
 ## Color Correction
 
@@ -44,7 +53,7 @@ Game Boy only. When **ON** (default), Game Boy games are coloured with a palette
 
 ## Bezel
 
-Overlays appear when the screen leaves room around a system's picture. Older systems retain the existing slot./Watomsk choices; the six added in 3.0 get their own overlays in the same visual style.
+Overlays appear when the screen leaves room around a system's picture. Most systems use Watomsk's overlays; the 3.0 handhelds and PICO-8 have slot.'s own, in the same style, drawn at your screen's size.
 
 | System | Choices |
 | --- | --- |
@@ -54,14 +63,17 @@ Overlays appear when the screen leaves room around a system's picture. Older sys
 | NES | OFF, NES, NES SILVER |
 | Super Nintendo | OFF, SNES, SNES ALT, SNES SILVER, SNES SILVER ALT |
 | Mega Drive | OFF, GENESIS CLASSIC, GENESIS, MEGA DRIVE |
-| Master System | OFF, MASTER SYSTEM |
+| Master System | OFF, MASTER SYSTEM (Watomsk's, default), SLOT. (slot.'s own) |
 | Game Gear | OFF, GAME GEAR |
 | Neo Geo Pocket/Color | OFF, AUTO, NEO GEO POCKET, NEO GEO POCKET COLOR |
 | WonderSwan/Color | OFF, AUTO, WONDERSWAN, WONDERSWAN COLOR |
 | Lynx | OFF, LYNX, LYNX GOLD |
 | Pokémon mini | OFF, POKÉMON MINI |
+| PICO-8 | OFF, POCKET (default), COLOR, PALETTE |
+| Neo Geo | OFF, NEO GEO |
+| PC Engine | OFF, AUTO, PC ENGINE, TURBOGRAFX-16 |
 
-AUTO on Neo Geo Pocket and WonderSwan picks the Color or monochrome overlay depending on the cartridge. These overlays are slot.'s own artwork; the earlier console designs continue to use Watomsk's overlays.
+AUTO on Neo Geo Pocket and WonderSwan picks the Color or monochrome overlay depending on the cartridge; on the PC Engine it picks TurboGrafx-16 for an American game, PC Engine otherwise. PICO-8's overlays frame its Integer picture where there is room beside it (not on square or near-square screens); POCKET is inspired by AnotherGlossy's PICO Pocket pack.
 
 ## LCD Effect
 

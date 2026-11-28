@@ -1,7 +1,7 @@
 # slot. for Android guide
 
 
-slot. for Android is a cartridge-first playshell for Android handhelds. Pick a cartridge from a shelf, insert it, play, then eject it. This guide documents **version 3.1**.
+slot. for Android is a cartridge-first playshell for Android handhelds. Pick a cartridge from a shelf, insert it, play, then eject it. This guide documents **version 3.2**.
 
 ## Start here
 
@@ -27,6 +27,11 @@ slot. for Android is a cartridge-first playshell for Android handhelds. Pick a c
 - [[Special Games|Special-Games]] — Boktai and motion games.
 - [[Apps & Home Launcher|Apps-and-Home-Launcher]] — launch apps or use slot. as Home.
 
+## Systems
+
+- [[PokéDaisy|PokeDaisy]] — the core for your Pokémon games and ROM hacks: companion, HUD, minimap, views.
+- [[PICO-8]] — fake-08, your own PICO-8, Splore and its favourites.
+
 ## Handhelds
 
 - [[KONKR Pocket Advance|KONKR-Pocket-Advance]]
@@ -35,11 +40,11 @@ slot. for Android is a cartridge-first playshell for Android handhelds. Pick a c
 
 ## Systems and cores
 
-| Shelf (12) | Core(s) |
+| Shelf (15) | Core(s) |
 | --- | --- |
-| Game Boy Advance | mGBA, gpSP |
-| Game Boy | mGBA, Gambatte |
-| Game Boy Color | mGBA, Gambatte |
+| Game Boy Advance | mGBA, gpSP (+ PokéDaisy) |
+| Game Boy | mGBA, Gambatte (+ PokéDaisy) |
+| Game Boy Color | mGBA, Gambatte (+ PokéDaisy) |
 | NES / Famicom | FCEUmm, Nestopia |
 | Super Nintendo | Snes9x, bsnes |
 | Mega Drive / Genesis | Genesis Plus GX, PicoDrive |
@@ -49,7 +54,10 @@ slot. for Android is a cartridge-first playshell for Android handhelds. Pick a c
 | WonderSwan / Color | Beetle WonderSwan (one core) |
 | Atari Lynx | Handy, Beetle Lynx |
 | Pokémon mini | PokeMini (one core) |
+| PICO-8 | fake-08, PICO-8 (your own copy) |
+| Neo Geo | FinalBurn Neo (`.zip`), Geolith (`.neo`) |
+| PC Engine / TurboGrafx-16 | Beetle PCE Fast, Beetle PCE |
 
-Neo Geo Pocket and Color share a shelf; WonderSwan and Color share another. The available features vary by system and core — see [[Cores & Saves|Cores-and-Saves]], [[Cheats]], and [[Multiplayer]].
+Neo Geo Pocket and Color share a shelf; WonderSwan and Color share another; PC Engine, TurboGrafx-16 and SuperGrafx share one too. PokéDaisy is a third core for the Pokémon games only. The available features vary by system and core — see [[Cores & Saves|Cores-and-Saves]], [[Cheats]], and [[Multiplayer]].
 
 [[Credits]] lists the original creators and third-party components. Something missing? [Open an issue](https://github.com/Baggio94/slot-for-android/issues).

@@ -2,7 +2,7 @@
 
 ## Cores
 
-slot. 3.0 has **12 shelves**. Most offer two cores; WonderSwan and Pokémon mini have just one.
+slot. 3.2 has **15 shelves**. Most offer two cores; WonderSwan and Pokémon mini have just one.
 
 | System | Default core | Other core |
 | --- | --- | --- |
@@ -17,12 +17,20 @@ slot. 3.0 has **12 shelves**. Most offer two cores; WonderSwan and Pokémon mini
 | WonderSwan / Color | Beetle WonderSwan | — |
 | Atari Lynx | Handy | Beetle Lynx |
 | Pokémon mini | PokeMini | — |
+| PICO-8 | fake-08 | PICO-8 (your own copy) |
+| Neo Geo | FinalBurn Neo (`.zip` sets) | Geolith (`.neo` files) |
+| PC Engine / TurboGrafx-16 | Beetle PCE Fast | Beetle PCE (always for SuperGrafx) |
+
+**PokéDaisy** is a third core for the Pokémon games and their ROM hacks on Game Boy, Game Boy Color and Game Boy Advance, and their default. See [[PokéDaisy|PokeDaisy]].
 
 - For a whole system: **START → Settings → Systems → [system] → Default Core** (where two cores exist).
 - For a game: **SELECT** on its cartridge and choose a core.
 - RetroAchievements on Super Nintendo use Snes9x, not bsnes.
-- Master System multiplayer needs Genesis Plus GX; Gearsystem does not offer netplay. On the other five newly added system shelves there is no multiplayer in 3.0.
+- Master System multiplayer needs Genesis Plus GX; Gearsystem does not offer netplay. Game Gear, Neo Geo Pocket, WonderSwan, Lynx, Pokémon mini, PICO-8, Neo Geo and PC Engine have no netplay; Neo Geo and PC Engine take a second controller on the same handheld.
 - Beetle Lynx requires `lynxboot.img`. Handy works without it.
+- On the Neo Geo the file decides: FinalBurn Neo plays the `.zip` sets, Geolith the `.neo` files, and neither plays the other's.
+- A SuperGrafx game (`.sgx`, or a `.pce` in a `supergrafx` folder) always plays on Beetle PCE: Beetle PCE Fast has no SuperGrafx. slot. has no PC Engine CD games.
+- The Neo Geo needs `neogeo.zip` (or `aes.zip`) in the BIOS folder or next to your games. The PICO-8 core needs your own PICO-8 (see [[PICO-8]]).
 - Auto and manual save states are **core-specific**; a state from one core cannot load in another.
 
 A game's individual emulation and visual settings are saved per game/core where appropriate. See [[Settings]] and [[Multiplayer]].
@@ -40,13 +48,17 @@ By default both live inside the app. Choose your own folders in **START → Libr
 
 ## Share Core Saves
 
-**START → Library → Saves & States → Share Core Saves** (default OFF) copies compatible in-game saves between available cores of a system. This is not the same as sharing states: those must stay with their original core. Systems with only one core have no alternate to share with, and a different save format or core behavior may limit interchange.
+**START → Library → Saves & States → Share Core Saves** (default OFF) copies compatible in-game saves between available cores of a system. In 3.2 it also covers Master System, Game Gear, Neo Geo Pocket and PICO-8. PokéDaisy needs no sharing: its save is mGBA's own file. This is not the same as sharing states: those must stay with their original core. Systems with only one core have no alternate to share with, and a different save format or core behavior may limit interchange.
 
 ## RetroArch
 
 slot. uses RetroArch-style per-core save folders and auto/manual states. Point **Choose Save Folder** and **Choose Save State Folder** at RetroArch's folders, then enable RetroArch's per-core organization. Choose the **same core** when you want a save state to load in either app.
 
-Not all in-game saves end in `.srm`: Handy (Lynx) uses `.eeprom`, PokeMini uses `.eep`, Beetle NeoPop uses `.flash` and RACE uses `.ngf`. Most other cores use `.srm` (with `.rtc` where applicable). Their filenames and formats matter when moving them between apps or devices.
+Not all in-game saves end in `.srm`: Handy (Lynx) uses `.eeprom`, PokeMini uses `.eep`, Beetle NeoPop uses `.flash` and RACE uses `.ngf`. On the Neo Geo, FinalBurn Neo keeps `.fs` and its memory card `.memcard` in a `fbneo` folder inside its save folder, and Geolith keeps `.mcr` (memory card), `.nv` and `.srm`. PICO-8 games save to `.p8d.txt`. Most other cores use `.srm` (with `.rtc` where applicable). Their filenames and formats matter when moving them between apps or devices.
+
+To share Neo Geo memory card saves with RetroArch, set FinalBurn Neo's **Memory card mode** to **Per-game** in RetroArch (save states work without it). After a transfer that keeps your RetroArch folder's save, slot. resumes from RetroArch's state instead of restarting the game.
+
+Since 3.2, bsnes comes from its author's own source, as in RetroArch, so bsnes save states work in both apps. bsnes states made by earlier versions of slot. can no longer be loaded; in-game saves are kept.
 
 The [[slot. Folder|slot.-Folder]], RetroArch folder selection and [[RomM]] sync solve different needs and can be used separately. RomM state sync moves **only auto-resume states** for the matching core, not every manual state slot.
 

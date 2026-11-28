@@ -18,10 +18,13 @@ L1 / R1 move between shelves, skipping systems without any games:
 10. WonderSwan / Color (shared shelf)
 11. Atari Lynx
 12. Pokémon mini
-13. Recents (when enabled in **Settings → Interface**)
-14. Favorites
+13. PICO-8 (with **Splore** first when you have your own PICO-8, see [[PICO-8]])
+14. Neo Geo
+15. PC Engine / TurboGrafx-16 / SuperGrafx (shared shelf)
+16. Recents (when enabled in **Settings → Interface**)
+17. Favorites
 
-Every new system has its own cartridge model, label and slot bar. The colour/clear/glitter finishes in [[Cart Studio|Cart-Studio]] work with the new moulds. The theme's Default wallpapers include a mosaic for each supported shelf.
+Every system has its own cartridge model, label and slot bar. A Neo Geo game you have both as a `.zip` set and as a `.neo` file shows as one cartridge: it starts on FinalBurn Neo, and **SELECT** lets you choose Geolith. The colour/clear/glitter finishes in [[Cart Studio|Cart-Studio]] work with the new moulds. The theme's Default wallpapers include a mosaic for each supported shelf.
 
 ### Game Boy Advance Video
 
@@ -53,6 +56,7 @@ Choose how the page moves in **Settings → Interface → Shelves**:
 
 - **Scroll** (default): the tiles glide from side to side, like the carousel. Hold a direction to go faster, or swipe and let go.
 - **Grid**: the tiles go row by row, with one large cartridge per system.
+- **Off**: **B** on the shelf no longer opens the Shelves page.
 
 ## Playing
 
@@ -61,7 +65,7 @@ Choose how the page moves in **Settings → Interface → Shelves**:
 
 ## Choosing a core
 
-Press **SELECT** on a cartridge to choose the emulation core for this game. The cartridge opens and shows its two chips: pick one with **← / →** and press **A** to keep it. **B** closes without changing anything. On a touchscreen, push the cartridge up and tap a chip.
+Press **SELECT** on a cartridge to choose the emulation core for this game. The cartridge opens and shows its chips (a third one, PokéDaisy, on the Pokémon games: see [[PokéDaisy|PokeDaisy]]): pick one with **← / →** and press **A** to keep it. **B** closes without changing anything. On a touchscreen, push the cartridge up and tap a chip.
 
 The default core of each system is set in **Settings → Systems → [system] → Default Core**. See [Cores & Saves](Cores-and-Saves).
 
