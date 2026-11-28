@@ -21,7 +21,7 @@ slot. 3.2 has **15 shelves**. Most offer two cores; WonderSwan and Pokémon mini
 | Neo Geo | FinalBurn Neo (`.zip` sets) | Geolith (`.neo` files) |
 | PC Engine / TurboGrafx-16 | Beetle PCE Fast | Beetle PCE (always for SuperGrafx) |
 
-**PokéDaisy** is a third core for the Pokémon games and their ROM hacks on Game Boy, Game Boy Color and Game Boy Advance, and their default. See [[PokéDaisy|PokeDaisy]].
+**PokéDaisy** is a third core for the Pokémon games and their ROM hacks on Game Boy, Game Boy Color and Game Boy Advance, and their default. See [PokéDaisy](#pokédaisy) below.
 
 - For a whole system: **START → Settings → Systems → [system] → Default Core** (where two cores exist).
 - For a game: **SELECT** on its cartridge and choose a core.
@@ -30,10 +30,27 @@ slot. 3.2 has **15 shelves**. Most offer two cores; WonderSwan and Pokémon mini
 - Beetle Lynx requires `lynxboot.img`. Handy works without it.
 - On the Neo Geo the file decides: FinalBurn Neo plays the `.zip` sets, Geolith the `.neo` files, and neither plays the other's.
 - A SuperGrafx game (`.sgx`, or a `.pce` in a `supergrafx` folder) always plays on Beetle PCE: Beetle PCE Fast has no SuperGrafx. slot. has no PC Engine CD games.
-- The Neo Geo needs `neogeo.zip` (or `aes.zip`) in the BIOS folder or next to your games. The PICO-8 core needs your own PICO-8 (see [[PICO-8]]).
+- The Neo Geo needs `neogeo.zip` (or `aes.zip`) in the BIOS folder or next to your games. The PICO-8 core needs your own PICO-8 (see [PICO-8](#pico-8) below).
 - Auto and manual save states are **core-specific**; a state from one core cannot load in another.
 
 A game's individual emulation and visual settings are saved per game/core where appropriate. See [[Settings]] and [[Multiplayer]].
+
+### PokéDaisy
+
+PokéDaisy is mGBA with a companion, based on PokeDaisy by Lidor Itzhari: the game fills the screen whatever your handheld's screen ratio, with a HUD, a minimap and palettes, right in the game.
+
+- **Games:** the main Pokémon games in every language, and the ROM hacks made from them. Game Boy / Color: Red, Blue, Green, Yellow, Gold, Silver, Crystal. Game Boy Advance: Ruby, Sapphire, FireRed, LeafGreen, Emerald. A ROM hack keeps its base game's header, so slot. recognises it too. Spin-offs (Pinball, Puzzle Challenge, Trading Card Game…) are not PokéDaisy games; a version PokéDaisy doesn't fully know still plays, without the companion.
+- **Choosing it:** it is the third chip on these games' board, and their default core: they start on it unless you pick another core for the game. It is never a whole system's default.
+- **Saves:** your in-game save is **mGBA's own file**, so you can go from PokéDaisy to mGBA and back at any time. With Share Core Saves OFF, a Game Boy or Game Boy Color game still finds the other core's save the first time PokéDaisy has none. Save states belong to PokéDaisy, as on every core.
+- **Controls:** **X** opens the companion, **Y** its quick menu, **L3** moves the HUD's cursor, **L1 / R1** are the companion's tabs (and the GBA's shoulders). The [Game Menu](Game-Menu) has **Companion** and **Quick Menu** rows too. On a touchscreen, tap the HUD and the companion's tabs and buttons.
+- **Screen:** see [PokéDaisy's views](Screen-Shaders-and-Effects#pokédaisy).
+- RetroAchievements work as on mGBA. There is no Link Cable (use mGBA for trades and battles) and no Run-Ahead.
+
+### PICO-8
+
+- **fake-08** (default), by jtothebell, is built into slot. The **PICO-8** core is your own copy of PICO-8 (see [Getting Started](Getting-Started#your-own-pico-8)); it plays carts exactly as PICO-8 does and adds Splore.
+- **Saves:** a PICO-8 game saves its progress itself (its *cartdata*), kept as a `.p8d.txt` file per game in the core's save folder (`fake-08` or `PICO-8`). With **Share Core Saves** ON, the PICO-8 core plays the same save as fake-08. Save states belong to their core.
+- No RetroAchievements, cheats or multiplayer.
 
 ## Saves
 

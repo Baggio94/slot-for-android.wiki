@@ -47,11 +47,21 @@ slot. was first made for the KONKR Pocket Advance and adapts to other handhelds:
 In **START → Library**, you can also choose:
 
 - **Choose slot. Folder:** stores slot.'s saves, states, labels, Cart Studio edits and portable settings on internal or SD storage. See [[slot. Folder|slot.-Folder]].
-- **Choose BIOS Folder:** imports recognized firmware files from a folder of your choice. Supported names: `gba_bios.bin`, `gb_bios.bin`, `gbc_bios.bin`, `lynxboot.img`, `bios.gg`, `bios_U.sms`, `bios_E.sms`, `bios_J.sms`, `bios_MD.bin`, `bios.min`, `neogeo.zip` and `aes.zip` (Neo Geo), and your own PICO-8's Raspberry Pi zip, `pico-8_…_raspi.zip` (see [[PICO-8]]). Only use BIOS files that you are entitled to use. Most systems and cores can start without one; **Beetle Lynx requires `lynxboot.img`**, whereas Handy does not. **The Neo Geo needs `neogeo.zip`**, in the BIOS folder or next to your games.
+- **Choose BIOS Folder:** imports recognized firmware files from a folder of your choice. Supported names: `gba_bios.bin`, `gb_bios.bin`, `gbc_bios.bin`, `lynxboot.img`, `bios.gg`, `bios_U.sms`, `bios_E.sms`, `bios_J.sms`, `bios_MD.bin`, `bios.min`, `neogeo.zip` and `aes.zip` (Neo Geo), and your own PICO-8's Raspberry Pi zip, `pico-8_…_raspi.zip` (see [Your own PICO-8](#your-own-pico-8) below). Only use BIOS files that you are entitled to use. Most systems and cores can start without one; **Beetle Lynx requires `lynxboot.img`**, whereas Handy does not. **The Neo Geo needs `neogeo.zip`**, in the BIOS folder or next to your games.
 - **Saves & States → Choose Save Folder / Choose Save State Folder:** choose external save and state directories, including RetroArch's.
 - **Saves & States → Sync Saves with RomM / Sync States with RomM:** optional sync with your server. State sync requires save sync and uses the **same core** on both devices. See [[RomM]].
 
 slot. doesn't ask for a BIOS folder on the first launch: choose one any time in **START → Library**. When downloading games through RomM, slot. fetches a missing BIOS automatically for every supported system; existing firmware is not replaced.
+
+## Your own PICO-8
+
+PICO-8 games play on **fake-08**, built into slot., with nothing else needed. slot. does not include PICO-8 or any of its files, but if you own it, you can play your carts on the real PICO-8 too:
+
+1. Download the **Raspberry Pi** version of PICO-8 from your Lexaloffle account: `pico-8_…_raspi.zip` (tested with 0.2.7).
+2. Put it in your BIOS folder (**START → Library → Choose BIOS Folder**). The zip itself works, as do its `pico8_64` and `pico8.dat` files, at the top of the folder or in a `pico-8` folder inside it.
+3. The **PICO-8** core appears on the cartridges' board, and **Splore** becomes the first cart of the PICO-8 shelf (see [Shelves](Shelves#splore)).
+
+Choose the core for one cart with **SELECT** on the shelf, or for every cart in **START → Settings → Systems → PICO-8 → Default Core**. A `.p8.png` cart brings its own label: slot. cuts it out of the cart's picture, with no download.
 
 ## Update slot.
 

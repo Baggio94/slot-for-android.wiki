@@ -14,7 +14,7 @@ NES and Super Nintendo on narrow displays (square and near-square) use square pi
 
 **Master System and Mega Drive** normally remain **4:3**. On narrow screens, the games identified as using a 256-wide picture can switch to square-pixel **8:7** and integer overscale; their 320-wide title screens or menus keep 4:3. Other games are not forced into 8:7. These are 3.0 adjustments, not a change to all Mega Drive titles.
 
-Game Gear uses square 160×144 pixels (**10:9**); Neo Geo Pocket uses 160×152, WonderSwan is 224×144 or 144×224 for vertical games, Lynx 160×102 and Pokémon mini 96×64. A WonderSwan game's upright orientation and controls are handled automatically.
+PICO-8's 128×128 picture is always shown at a whole scale (**Integer**): on a 1080-line screen it is enlarged 9 times, cropping 4 PICO-8 pixels at the top and bottom. Game Gear uses square 160×144 pixels (**10:9**); Neo Geo Pocket uses 160×152, WonderSwan is 224×144 or 144×224 for vertical games, Lynx 160×102 and Pokémon mini 96×64. A WonderSwan game's upright orientation and controls are handled automatically.
 
 On a new installation, NES, Super Nintendo, Mega Drive and Master System games start in **Integer** when the next whole scale fits your screen, cutting at most 8 pixels per edge (the part a TV hid); otherwise in **Original Ratio**. slot. decides for each game's own picture when it starts. A screen size you choose for a game, or for a system in **Settings → Systems**, always comes first. Integer cuts at most 4 pixels per edge on handheld systems. When Integer and Original Ratio give the same picture, the menus show one choice.
 
@@ -32,7 +32,7 @@ A shader changes how the picture is drawn. While playing, use **SELECT + A/B** f
 - **Game Gear, Neo Geo Pocket/Color, WonderSwan/Color, Atari Lynx and PICO-8:** Off, Sharp Bilinear, LCD1x, LCD3x, zfast LCD, Simpletex, Dot, LCD Grid V2.
 - **Pokémon mini:** Off or Sharp Bilinear; the PokeMini core separately offers LCD Filter (Dot Matrix/Scanlines/None), LCD Mode and Palette.
 
-New-system defaults: **zfast-crt** on Master System, Neo Geo and PC Engine, **LCD3x** on Game Gear, Neo Geo Pocket, WonderSwan and Lynx, **Off** on Pokémon mini and PICO-8. Games played by [[PokéDaisy|PokeDaisy]] start with their own values. The existing GB/GBC/GBA defaults are unchanged. Some heavier CRT shaders need more GPU power.
+New-system defaults: **zfast-crt** on Master System, Neo Geo and PC Engine, **LCD3x** on Game Gear, Neo Geo Pocket, WonderSwan and Lynx, **Off** on Pokémon mini and PICO-8. Games played by PokéDaisy start with their own values (see [PokéDaisy](#pokédaisy) below). The existing GB/GBC/GBA defaults are unchanged. Some heavier CRT shaders need more GPU power.
 
 ## Vignette and Curvature
 
@@ -102,6 +102,20 @@ Some games flicker sprites on and off every other frame to draw shadows or trans
 ## Dither Blending
 
 Mega Drive only. Many Mega Drive games used striped or checkered patterns (dithering) for water, shadows and glass, which a TV blurred into a see-through colour. **ON** blends these patterns the same way. It uses Sp00kyFox's GDAPT, with the author's permission. Default: **OFF**.
+
+## PokéDaisy
+
+On the Pokémon games played by PokéDaisy (see [Cores & Saves](Cores-and-Saves#pokédaisy)), **Screen Size** and **SELECT + Up / Down** choose PokéDaisy's view instead:
+
+| View | What it does |
+| --- | --- |
+| **ORIGINAL** | The game's own picture, at slot.'s screen size, as on mGBA. |
+| **EXPAND** (default) | The game's scale, with the map rebuilt out to the screen's edges. |
+| **ZOOM 1 to 5** | Each step one whole scale further out: more of the map around you. |
+
+The view is kept per game. **Intro** (with EXPAND and ZOOM) chooses how the start-up screens and title menus are shown: **EXPAND** (default) keeps the wide screen with plain sides, **ORIGINAL** shows them at the game's own shape.
+
+A game on PokéDaisy starts with its own values: **Simpletex** on Game Boy and Game Boy Color, **LCD3x** on Game Boy Advance, **Pixel Transparency**, no Frame Blending, no Color Correction, and the Game Boy palette on. What you change in the game's own menu stays the game's; the other cores keep the values of **Settings → Systems**. The HUD is drawn sharp at the screen's corners, and the shader and LCD Effect are not applied to the companion and quick menu.
 
 ## Game Boy Advance Video
 

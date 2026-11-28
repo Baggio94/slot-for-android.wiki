@@ -18,7 +18,7 @@ L1 / R1 move between shelves, skipping systems without any games:
 10. WonderSwan / Color (shared shelf)
 11. Atari Lynx
 12. Pokémon mini
-13. PICO-8 (with **Splore** first when you have your own PICO-8, see [[PICO-8]])
+13. PICO-8 (with **Splore** first when you have your own PICO-8, see [Splore](#splore))
 14. Neo Geo
 15. PC Engine / TurboGrafx-16 / SuperGrafx (shared shelf)
 16. Recents (when enabled in **Settings → Interface**)
@@ -29,6 +29,12 @@ Every system has its own cartridge model, label and slot bar. A Neo Geo game you
 ### Game Boy Advance Video
 
 GBA Video cartridges have a separate shelf, reached from the GBA shelf with L2 or R2. See [[Screen, Shaders & Effects|Screen-Shaders-and-Effects]] for their video options.
+
+### Splore
+
+With your own PICO-8 (see [Getting Started](Getting-Started#your-own-pico-8)), **Splore**, PICO-8's cart browser, is the first cart of the PICO-8 shelf. Insert it to browse and play the carts of the Lexaloffle BBS (an Internet connection is needed).
+
+A cart you mark as a favourite in Splore is saved in the `pico8` folder of your ROM folder (slot. creates it if needed) and appears on the PICO-8 shelf like any other cart. Each favourite is saved once: if you delete it from the shelf later, it stays off, even while it is still a favourite in Splore. Splore's own downloads, settings and logs stay inside slot. and are not copied to your [slot. folder](slot.-Folder).
 
 ## Browsing
 
@@ -65,7 +71,7 @@ Choose how the page moves in **Settings → Interface → Shelves**:
 
 ## Choosing a core
 
-Press **SELECT** on a cartridge to choose the emulation core for this game. The cartridge opens and shows its chips (a third one, PokéDaisy, on the Pokémon games: see [[PokéDaisy|PokeDaisy]]): pick one with **← / →** and press **A** to keep it. **B** closes without changing anything. On a touchscreen, push the cartridge up and tap a chip.
+Press **SELECT** on a cartridge to choose the emulation core for this game. The cartridge opens and shows its chips (a third one, PokéDaisy, on the Pokémon games: see [[Cores & Saves|Cores-and-Saves]]): pick one with **← / →** and press **A** to keep it. **B** closes without changing anything. On a touchscreen, push the cartridge up and tap a chip.
 
 The default core of each system is set in **Settings → Systems → [system] → Default Core**. See [Cores & Saves](Cores-and-Saves).
 

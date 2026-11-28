@@ -14,7 +14,7 @@ slot. for Android is a cartridge-first playshell for Android handhelds. Pick a c
 - [[Game Menu|Game-Menu]] — save states, settings and multiplayer while playing.
 - [[Settings]] — every menu, including 3.0 system options and RomM state syncing.
 - [[Screen, Shaders & Effects|Screen-Shaders-and-Effects]] — screen size, 8:7, shaders, overlays and blending.
-- [[Cores & Saves|Cores-and-Saves]] — supported cores, save formats, RetroArch and Syncthing.
+- [[Cores & Saves|Cores-and-Saves]] — supported cores (PokéDaisy and PICO-8 included), save formats, RetroArch and Syncthing.
 - [[slot. Folder|slot.-Folder]] — bring your slot. data from one handheld to another.
 
 ## Features
@@ -26,11 +26,6 @@ slot. for Android is a cartridge-first playshell for Android handhelds. Pick a c
 - [[Cheats]] — built-in databases for supported cores, and your own files.
 - [[Special Games|Special-Games]] — Boktai and motion games.
 - [[Apps & Home Launcher|Apps-and-Home-Launcher]] — launch apps or use slot. as Home.
-
-## Systems
-
-- [[PokéDaisy|PokeDaisy]] — the core for your Pokémon games and ROM hacks: companion, HUD, minimap, views.
-- [[PICO-8]] — fake-08, your own PICO-8, Splore and its favourites.
 
 ## Handhelds
 

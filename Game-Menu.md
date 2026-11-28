@@ -9,6 +9,7 @@ Tap the **slot. cap**, or press **SELECT + X**, while playing. The game pauses.
 | **Multiplayer** | Host or join a game. See [Multiplayer](Multiplayer). |
 | **Cheats** | Turn the game's cheats on or off. See [Cheats](Cheats). |
 | **Settings** | Settings for this game (see below). |
+| **Companion**, **Quick Menu** | On PokéDaisy only: open its companion (also **X**) or its quick menu (also **Y**). See [Cores & Saves](Cores-and-Saves#pokédaisy). |
 | **Save and Eject** | Saves the game and returns to the shelf. |
 
 During a multiplayer session the menu shows only Resume, Multiplayer, Settings and Save and Eject.

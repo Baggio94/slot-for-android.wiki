@@ -67,7 +67,7 @@ The Controls page under each system maps the actual console buttons, not just ge
 | Neo Geo | A = B, B = A, C = Y, D = X, Coin = SELECT, START = START. |
 | PC Engine | I = A, II = B, SELECT = SELECT, Run = START. With **Pad → 6 BUTTONS**: III = Y, IV = X, V = L1, VI = R1. |
 
-On the Pokémon games played by [[PokéDaisy|PokeDaisy]], **X** opens its companion, **Y** its quick menu, **L3** moves the HUD's cursor, and **SELECT + Up / Down** change its view.
+On the Pokémon games played by PokéDaisy (see [[Cores & Saves|Cores-and-Saves]]), **X** opens its companion, **Y** its quick menu, **L3** moves the HUD's cursor, and **SELECT + Up / Down** change its view.
 
 Core-specific options (No Sprite Limit, language, palette, LCD, etc.) are found in [[Settings]] and are separate from controller mapping.
 
