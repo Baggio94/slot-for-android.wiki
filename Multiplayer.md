@@ -15,7 +15,8 @@ slot. can link two Android handhelds, on the same Wi-Fi (**LAN**) or over the In
 | Mega Drive / Genesis Plus GX or PicoDrive | Two-player netplay. |
 | **Master System / Genesis Plus GX** | **Two-player netplay**; Gearsystem has no netplay. |
 | Game Gear, Neo Geo Pocket/Color, WonderSwan/Color, Lynx, Pokémon mini, PICO-8 | No slot. multiplayer. |
-| Neo Geo, PC Engine | No netplay; a second controller plays player 2 on the same handheld. |
+| Neo Geo | Two-player netplay with FinalBurn Neo. Geolith does not support netplay. |
+| PC Engine / TurboGrafx-16 / SuperGrafx | Two-player netplay with Beetle PCE Fast and Beetle PCE. |
 | Pokémon games on PokéDaisy | No multiplayer: use mGBA for trades and battles. |
 
 Support depends on the game, core and connection mode; both devices should use the same core and game.

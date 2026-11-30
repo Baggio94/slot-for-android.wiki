@@ -1,8 +1,12 @@
 # Cheats
 
-slot. includes files from [RetroArch's libretro-database](https://github.com/libretro/libretro-database) for **nine shelves**: Game Boy, Game Boy Color, Game Boy Advance, NES, Super Nintendo, Mega Drive, **Master System, Game Gear and WonderSwan/Color**. Availability still depends on the individual game and emulation core.
+slot. includes files from [RetroArch's libretro-database](https://github.com/libretro/libretro-database) for **ten shelves**: Game Boy, Game Boy Color, Game Boy Advance, NES, Super Nintendo, Mega Drive, **Master System, Game Gear, WonderSwan/Color and PC Engine**. Availability still depends on the individual game and emulation core.
 
-**Not available:** Neo Geo Pocket/Color (Beetle NeoPop and RACE), Atari Lynx (Handy and Beetle Lynx), Pokémon mini (PokeMini), PICO-8, Neo Geo and PC Engine. Those cores do not apply RetroArch cheat codes, so slot. does not offer built-in cheats for them. Adding a `.cht` file will not make those cores apply cheats.
+**Neo Geo:** Built-in cheats with FinalBurn Neo's own cheat database. Geolith does not support cheats.
+
+**PC Engine:** Built-in and custom cheats with Beetle PCE Fast. Beetle PCE does not support cheats.
+
+**Not available:** Neo Geo Pocket/Color (Beetle NeoPop and RACE), Atari Lynx (Handy and Beetle Lynx), Pokémon mini (PokeMini) and PICO-8. Those cores do not apply RetroArch cheat codes, so slot. does not offer built-in cheats for them. Adding a `.cht` file will not make those cores apply cheats.
 
 ## Use a cheat
 
