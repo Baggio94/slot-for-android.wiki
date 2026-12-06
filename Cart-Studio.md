@@ -1,39 +1,24 @@
 # Cart Studio
 
-slot. downloads your cartridges' labels automatically while you're online, for every system. They come from slot. for Android's own label collection. Game Boy, Game Boy Color and Game Boy Advance ROM hacks get their own fan-made labels instead of the original game's, thanks to Ddaretrogamer, krizdingus and every label artist. Neo Geo games get the label of their set, PC Engine HuCards labels from slot.'s own art set, and PICO-8 `.p8.png` carts their own picture, with no download.
+Cart Studio changes how a cartridge looks: its label, its colour, its plastic and its shape. Labels download automatically when the handheld is online.
 
-Cart Studio lets you change a cartridge's label and look, directly on the handheld.
+## Edit one cartridge
 
+Press **X** on a cartridge (or hold two fingers on it), then change its rows:
 
-### New cartridges
+- **Label**: the real label, the logo only, a handwritten **slot. label**, another game's label, or a picture.
+- **Background**: the colour behind a logo.
+- **Colour**: the shell colour; **A** shows the real shell colours of the system first.
+- **Finish**: Original, Solid, Clear, or glitter.
+- **Shape**: the mould, for systems that had several.
 
-Master System, Game Gear, Neo Geo Pocket/Color, WonderSwan/Color, Atari Lynx, Pokémon mini, PICO-8, Neo Geo and PC Engine have distinct cartridge shells, electronics, label shapes and slot bars. Cart Studio's **Colour**, **Original/Solid/Clear** and **Solid glitter/Clear glitter** finishes can be used with these new models. Where a system had different cartridge moulds, **Shape** offers the matching versions. Labels from the slot. for Android art collection follow the cartridge's label area. Original-style transparent materials and special cartridge variants keep the underlying board visible when applicable.
+**A** saves (or tap the cartridge), **B** leaves without saving.
 
-## One cartridge
+## Edit a whole system
 
-Highlight a cartridge on the shelf and press **X**, or hold it on a touchscreen.
+**START → Cart Studio** shows every cartridge of a system at once. **L1 / R1** change system, **A** edits a cartridge, **START** shows only those without a label, **Y** saves everything.
 
-| Row | What it does |
-|---|---|
-| **Label** | **Current**, **Real Label**, **Logo Only**, **slot. label**, **Search game…** (use another game's label, found by name; a few alternative labels for official games are found this way too) or **Picture…** (one of your own images). |
-| **Background** | The colour behind a logo. |
-| **Colour** | The shell colour. Press **A** for a chart of the system's real shell colours, followed by other colours. |
-| **Finish** | **Original**, **Solid**, **Clear**, **Solid glitter** or **Clear glitter**. |
-| **Shape** | The cartridge mould, for systems that had several (for example Famicom or Japanese Mega Drive cartridges). |
+Changes travel in the [slot. folder](slot.-Folder) and are kept across updates.
 
-Press **A** to save. The cartridge changes on the shelf right away.
-
-## A whole system
-
-Press **START → Cart Studio** to see every cartridge of a system at once.
-
-| Button | Action |
-|---|---|
-| L1 / R1 | Change system |
-| L2 / R2 | Jump from letter to letter |
-| A | Edit a cartridge |
-| SELECT | Change the size of the cartridges on the page |
-| Y | Save every edited cartridge |
-| B | Leave (slot. asks before dropping unsaved changes) |
-
-Edited cartridges wait on the page until you press **Y**.
+---
+**Previous:** [The Screen](The-Screen) · **Next:** [Themes & Wallpapers](Themes-and-Wallpapers)

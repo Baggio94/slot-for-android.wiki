@@ -1,29 +1,39 @@
 **[Home](Home)**
 
 **Start**
-- [Getting Started](Getting-Started)
+- [Installing & Updating](Installing-and-Updating)
 - [Controls & Hotkeys](Controls-and-Hotkeys)
-
-**Using slot.**
-- [Shelves](Shelves)
-- [Game Menu](Game-Menu)
-- [Settings](Settings)
-- [Screen, Shaders & Effects](Screen-Shaders-and-Effects)
-- [Cores & Saves](Cores-and-Saves)
+- [Tour](Tour)
+- [Systems & Cores](Systems-and-Cores)
+- [Your Handheld](Your-Handheld)
 - [slot. Folder](slot.-Folder)
 
-**Features**
-- [Cart Studio](Cart-Studio)
-- [RomM](RomM)
-- [RetroAchievements](RetroAchievements)
-- [Multiplayer](Multiplayer)
+**Playing**
+- [The Shelf](The-Shelf)
+- [Collections & Edit Mode](Collections-and-Edit-Mode)
+- [Playing Games](Playing-Games)
+- [Saves & States](Saves-and-States)
 - [Cheats](Cheats)
 - [Special Games](Special-Games)
-- [Apps & Home Launcher](Apps-and-Home-Launcher)
 
-**Handhelds**
-- [KONKR Pocket Advance](KONKR-Pocket-Advance)
-- [Retroid Pocket Classic](Retroid-Pocket-Classic)
-- [RG Rotate](RG-Rotate)
+**Playing Together**
+- [Multiplayer](Multiplayer)
+- [Cart Share](Cart-Share)
 
-**[Credits](Credits)**
+**Making It Yours**
+- [The Screen](The-Screen)
+- [Cart Studio](Cart-Studio)
+- [Themes & Wallpapers](Themes-and-Wallpapers)
+
+**Integrations**
+- [RetroAchievements](RetroAchievements)
+- [RomM](RomM)
+- [RetroArch & Syncthing](RetroArch-and-Syncthing)
+- [Home App & Apps](Home-App-and-Apps)
+
+**Reference & Help**
+- [Settings Explained](Settings-Explained)
+- [Storage Reference](Storage-Reference)
+- [Troubleshooting & FAQ](Troubleshooting-and-FAQ)
+- [Credits](Credits)
+- [Changelog](Changelog)
