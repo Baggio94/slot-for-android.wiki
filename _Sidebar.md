@@ -33,6 +33,7 @@
 
 **Reference & Help**
 - [Settings Explained](Settings-Explained)
+- [Screen Reference](Screen-Reference)
 - [Storage Reference](Storage-Reference)
 - [Troubleshooting & FAQ](Troubleshooting-and-FAQ)
 - [Credits](Credits)

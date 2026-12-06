@@ -41,4 +41,4 @@ Most cores save as `.srm` (with a `.rtc` for games with a clock). The others: Be
 States end in `.state`; the resume state in `.state.auto`. Screenshots go to `Pictures/Screenshots`.
 
 ---
-**Previous:** [Settings Explained](Settings-Explained) · **Next:** [Troubleshooting & FAQ](Troubleshooting-and-FAQ)
+**Previous:** [Screen Reference](Screen-Reference) · **Next:** [Troubleshooting & FAQ](Troubleshooting-and-FAQ)

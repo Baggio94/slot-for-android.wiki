@@ -1,6 +1,6 @@
 # Installing & Updating
 
-slot. needs an ARM64 Android handheld on **Android 12 or later**. It comes without games.
+slot. needs an ARM64 Android handheld on **Android 12 or later**. It comes without games. It was made for the KONKR Pocket Advance and adapts to every screen shape ([Your Handheld](Your-Handheld)).
 
 ## Install
 
@@ -12,13 +12,15 @@ slot. needs an ARM64 Android handheld on **Android 12 or later**. It comes witho
 1. Press **START → Library → Choose ROM Folder**.
 2. Choose the folder that **contains** the system folders (`gba`, `snes`…), not one of them.
 
-The cartridges appear with their labels. After adding games later: **Library → Refresh Library**.
+The cartridges appear with their labels, downloaded while online. After adding games later: **Library → Refresh Library**. Supported files and folder names: [Systems & Cores](Systems-and-Cores).
+
+A few systems need a BIOS file: choose its folder in **Library → Choose BIOS Folder** ([BIOS files](Systems-and-Cores#bios-files)).
 
 Choosing a [slot. folder](slot.-Folder) is recommended next: it keeps saves safe outside the app.
 
 ## Update
 
-When **Update available** shows on **About**, press **START → About → Install Update**. A newer APK can also be installed over the current one.
+slot. checks for updates when online (**Automatic Checks**). When **Update available** shows on **About**, press **START → About → Install Update**, then confirm in Android. A newer APK can also be installed over the current one.
 
 > Never uninstall slot. to update: it deletes the saves kept inside the app.
 

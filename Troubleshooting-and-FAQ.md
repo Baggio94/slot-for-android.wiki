@@ -16,6 +16,8 @@ Common problems, and what to do.
 
 **A Lynx game won't start on Beetle Lynx.** It needs `lynxboot.img`; Handy doesn't.
 
+**No Splore, or no PICO-8 core.** Put the Raspberry Pi zip of PICO-8 in the BIOS folder, then **Library → Refresh Library** ([PICO-8](Systems-and-Cores#pico-8)).
+
 ## Saves
 
 **A save state won't load.** States belong to the core that made them: switch back with **SELECT** on the cartridge.
@@ -28,6 +30,10 @@ Common problems, and what to do.
 
 **The game is small, or has black bars.** **SELECT + ↑** for a bigger picture, or choose a **Bezel**.
 
+**NES or Super Nintendo looks narrower than on a TV.** On square and near-square screens, slot. shows their pixels square (8:7), as the console drew them ([The Screen](The-Screen#square-and-near-square-screens-87)). **Stretch** fills the screen instead.
+
+**There is no Screen Ratio row.** The screen already has the system's shape (the GBA on the KONKR): the game fills it.
+
 **The game slows down with a shader.** Try a lighter shader, or **Frame Pacing → RESPONSIVE**, and turn Run-Ahead off.
 
 **A custom shader or overlay isn't listed.** Shaders must be `.glsl` or `.glslp` (not `.slang`). Overlays must have the screen's exact shape. Check they're not under `HIDDEN:` in `list.txt`. A shader that crashed stays off until its file changes.
@@ -39,6 +45,8 @@ Common problems, and what to do.
 **The other handheld isn't found.** Same slot. version, same game, same core, same Wi-Fi. On a guest network, use **WAN**.
 
 **"No handheld waiting" in Cart Share.** The other handheld must have slot. open on its shelf.
+
+**The slot. folder pill shows an error.** See [What the pill says](slot.-Folder#what-the-pill-says).
 
 ## Other
 
