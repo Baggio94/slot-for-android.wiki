@@ -30,16 +30,49 @@ Its 1240 × 1080 screen is nearly square: NES, Super Nintendo and PC Engine show
 
 ## Anbernic RG Rotate
 
-When the screen is closed, slot. pauses the game, shows a cover and can put the handheld to sleep. Set it up once on the RG Rotate:
+slot. supports the RG Rotate's square screen, its buttons and its rotating screen. When the screen is closed, slot. pauses the game, shows a cover and can put the handheld to sleep.
 
-1. **Settings → Security → Screen lock → Swipe.** slot. puts it to sleep under the lock screen; without one, it can only dim; with a PIN, unlocking comes before the game.
-2. **Settings → Handheld Game Console Settings → Rotate Setting → Slide out Setting → Wake Up and Unlock**: opening wakes it straight back to slot.
-3. Same place, **Slide into Setting → No Operation**: closing leaves slot.'s cover on screen.
-4. **Quick Settings** (swipe down twice) **→ Direction following system → On**: the cover is the right way up when closed.
+### Setup
+
+Set these once on the RG Rotate:
+
+1. **Settings → Security → Screen lock → Swipe.** slot. puts the RG Rotate to sleep under the lock screen. Without a lock screen, it can only dim the screen. With a PIN, unlocking comes before the game.
+2. **Settings → Handheld Game Console Settings → Rotate Setting → Slide out Setting → Wake Up and Unlock**, so opening the screen wakes the RG Rotate and goes straight back to slot.
+3. **Settings → Handheld Game Console Settings → Rotate Setting → Slide into Setting → No Operation**, so closing the screen leaves slot.'s cover on screen.
+4. **Quick Settings** (swipe down twice from the top) **→ Direction following system → On**, so the cover is the right way up when the screen is closed.
 5. **Settings → Handheld Game Console Settings → Quick Launcher → slot.**
-6. In slot.: **Settings → Handheld → Sleep When Closed → ON**, and allow the permission Android asks for.
 
-Always open slot. by holding the round side button, so the middle button works as the slot. cap. Choose the covers in **Settings → Handheld** ([Settings Explained](Settings-Explained#handheld)). Opening the screen goes back to the game, or to the cart the cover showed. Its square screen shows NES, Super Nintendo and PC Engine at 8:7.
+Then in slot.: **START → Settings → Handheld → Sleep When Closed → ON**, and allow the permission Android asks for.
+
+**Known issue:** opening the RG Rotate can briefly show Android's lock screen clock. Android shows its lock screen first when the RG Rotate wakes, and slot. can't come back any sooner without Android stopping it. A black lock screen wallpaper hides it well.
+
+### Buttons
+
+| Button | Action |
+| --- | --- |
+| **Middle button** | The slot. cap: press to insert a cartridge or open the game menu, double-press for the save state switcher, hold to save and eject |
+| **Round side button** | Hold to open slot. |
+
+Always open slot. by holding the round side button, so the middle button works as the slot. cap. Over an Android game, the middle button follows **Settings → Systems → Android** ([Android Games](Android-Games)).
+
+### Closing the screen
+
+When the screen closes, slot. shows a cover. Set it in **START → Settings → Handheld**:
+
+| Setting | Values | Default | What it does |
+| --- | --- | --- | --- |
+| **Playing** | Inserted Cart, Full Cart, Last Frame | Full Cart | The cover while a game is running. The game pauses until the screen opens again. |
+| **Game Info** | Off, Title, Time, All | All | Adds **Now Playing** to the Playing cover, with the game's title and system (**Title**), the time played (**Time**), or both (**All**). The time counts only while the game runs. |
+| **Standby** | Drifting Shelf, Last Played, Random Cart, Black, Digital Clock, Analog Clock | Drifting Shelf | The cover with no game. **Drifting Shelf** scrolls slowly from the cart in view. **Random Cart** shows a new cart each minute. |
+| **Dim After** | 5 S, 10 S, 15 S, 30 S | 15 S | Dims the screen after this time closed. |
+| **Sleep After** | 30 S, 1 MIN, 2 MIN, 5 MIN, NEVER | 1 MIN | This long after dimming, puts the RG Rotate to sleep (with Sleep When Closed on), or turns the screen fully dark. |
+| **Sleep When Closed** | ON, OFF | OFF | Lets slot. put the RG Rotate to sleep. Android asks for permission once. Shows **NEEDS SWIPE LOCK** when no lock screen is set. |
+
+Opening the screen goes back to the game, or to the cart the cover showed. Long titles scroll on the cover. Closing the screen over an Android game shows its cover with **Now Playing**; opening it returns to the game.
+
+### Screen
+
+The square screen shows NES, Super Nintendo and PC Engine at their 8:7 shape ([The Screen](The-Screen#square-and-near-square-screens-87)).
 
 ## Other handhelds
 

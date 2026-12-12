@@ -115,7 +115,7 @@ The [Android Games](Android-Games) page:
 RG Rotate only. What shows when the screen is closed:
 
 - **Playing** (Inserted Cart, **Full Cart**, Last Frame): the cover while a game is paused.
-- **Game Info** (**Off**, Title, Time, All): adds Now Playing to that cover: title and system, time played, or both.
+- **Game Info** (Off, Title, Time, **All**): adds Now Playing to that cover: title and system, time played, or both.
 - **Standby** (**Drifting Shelf**, Last Played, Random Cart, Black, Digital Clock, Analog Clock): the cover with no game. Random Cart changes each minute.
 - **Dim After** (5 S, 10 S, **15 S**, 30 S): when the closed screen dims.
 - **Sleep After** (30 S, **1 MIN**, 2 MIN, 5 MIN, NEVER): how long after dimming the handheld sleeps, or the screen goes dark.

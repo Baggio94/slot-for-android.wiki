@@ -5,7 +5,7 @@
 - [Controls & Hotkeys](Controls-and-Hotkeys)
 - [Tour](Tour)
 - [Systems & Cores](Systems-and-Cores)
-- [Your Handheld](Your-Handheld)
+- [Your Handheld (KPA, RPC, Rotate, Others)](Your-Handheld)
 - [slot. Folder](slot.-Folder)
 
 **Playing**
