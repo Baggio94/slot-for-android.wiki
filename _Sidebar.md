@@ -15,6 +15,7 @@
 - [Saves & States](Saves-and-States)
 - [Cheats](Cheats)
 - [Special Games](Special-Games)
+- [Android Games](Android-Games)
 
 **Playing Together**
 - [Multiplayer](Multiplayer)

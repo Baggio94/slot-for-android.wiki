@@ -74,6 +74,19 @@ Rows of one system:
 
 GBA Video has its own page: Shader, **Upscaler** (Off, Bilinear, **FSR**, Anime4K Fast, Anime4K), Color Correction, Screen Ratio, Bezel ([The Screen](The-Screen#gba-video)).
 
+### Android
+
+The [Android Games](Android-Games) page:
+
+- **Auto Detection** (**ON** / OFF): the apps Android files as games are on the shelf.
+- **Show All Apps** (ON / **OFF**): every app is on the shelf.
+- **Slot Cap Press** (KEEP OPEN, CLOSE GAME, NONE; KONKR, RG Rotate, Retroid Pocket Classic): what a press of the slot. cap does over an Android game. **NONE** on the KONKR, **KEEP OPEN** on the others. Android 14 and later: KEEP OPEN or NONE.
+- **Slot Cap Hold** (**KEEP OPEN**, CLOSE GAME): what holding it, or **SELECT + START**, does. Not on Android 14 and later.
+- **On Eject** (**KEEP OPEN**, CLOSE GAME; handhelds without a slot. cap): what **SELECT + START** does. Not on Android 14 and later.
+- **In Recent Apps** (**SHOW** / HIDE; Android 12 and 13): the games slot. starts in Android's recent apps.
+- **Back to slot.**: opens Android's setting for slot.'s button service, needed to come back from a game.
+- **Home Screen**: opens Android's home app setting; shows SLOT. when slot. is the home app.
+
 ## Gameplay
 
 - **Fast Forward** (OFF, 2×, **3×**, 4×, 6×, MAX): the speed while **R2** is held. MAX: as fast as the handheld can.

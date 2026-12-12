@@ -6,14 +6,16 @@ slot.'s colours and the picture behind the shelves are set in **START → Settin
 
 **Dark** (default), **OLED** (true black), **Light**, or **Original** (each console's slot in its own colours).
 
+Custom themes: a theme file put in the **Themes** folder of the [slot. folder](slot.-Folder) appears in the list. How to write one: [THEMES.md](https://github.com/Baggio94/slot-for-android/blob/main/docs/THEMES.md).
+
 ## Wallpaper
 
-In **Wallpaper**, choose a picture for every shelf (**General**), for one shelf, or for each collection:
+In **Wallpaper**, **Shelf** chooses whose picture is set: every shelf (**General**), one system with games, or a collection (listed after the systems). Then:
 
 - **None** (default): the theme's colour.
 - **Default**: the shelf's own mosaic, in the theme's colours.
 - **slot.**: the wood shelf.
-- **Random** (General only), or an image added with **Import Wallpaper** (**Delete Wallpaper** removes it).
+- **Random** (General only), or an image added with **Import Wallpaper** (**Delete Wallpaper** removes it). A collection's imported image is saved under its name in Wallpapers.
 
 **Blur** softens it so the cartridges stand out. **Halo** fades the mosaic's lines into a glow; **Tint** darkens an imported image.
 

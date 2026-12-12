@@ -23,4 +23,4 @@ WarioWare: Twisted!, Yoshi Topsy-Turvy, Koro Koro Puzzle and Kirby Tilt 'n' Tumb
 The "(Gyro Fix)" versions of WarioWare: Twisted! are patched for the D-pad and ignore the motion.
 
 ---
-**Previous:** [Cheats](Cheats) · **Next:** [Multiplayer](Multiplayer)
+**Previous:** [Cheats](Cheats) · **Next:** [Android Games](Android-Games)

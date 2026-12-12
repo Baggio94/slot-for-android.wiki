@@ -9,7 +9,9 @@ What changed in each version of slot. for Android:
 
 | Version | Date | Highlights |
 | --- | --- | --- |
-| **3.3.0** | December 2026 | Collections and edit mode, Cart Share, your own RetroArch shaders and overlays, cartridge shadows, label scenes, RetroAchievements drawn in the game, Rollback and smoother multiplayer, PokeDaisy 1.7.0 |
+| **3.4.0** | December 2026 | Android games as a system of their own, slot. as the home app out of the recent apps, custom themes, collection wallpapers on the Shelf row |
+| 3.3.1 | 7 December 2026 | More labels found by name, Japanese cartridges for Japanese games |
+| 3.3.0 | 6 December 2026 | Collections and edit mode, Cart Share, your own RetroArch shaders and overlays, cartridge shadows, label scenes, RetroAchievements drawn in the game, Rollback and smoother multiplayer, PokeDaisy 1.7.0 |
 | 3.2.2 | 30 November 2026 | Neo Geo and PC Engine multiplayer and cheats, PICO-8 on square screens |
 | 3.2.1 | 29 November 2026 | Fast forward sound at 3× and more, PokeDaisy quick menu on square screens |
 | 3.2.0 | 28 November 2026 | Neo Geo, PC Engine, PICO-8, PokeDaisy |

@@ -37,4 +37,4 @@ slot. keeps both handhelds in step by itself. **Show Stats** shows the input del
 During a session, cheats are off and Boktai's Sun can't be changed.
 
 ---
-**Previous:** [Special Games](Special-Games) · **Next:** [Cart Share](Cart-Share)
+**Previous:** [Android Games](Android-Games) · **Next:** [Cart Share](Cart-Share)

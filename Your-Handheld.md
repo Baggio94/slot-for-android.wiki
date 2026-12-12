@@ -15,6 +15,8 @@ The **slot. cap** inserts and ejects cartridges: the round button on top of the 
 
 No slot. cap? Use **A** to insert, **SELECT + X** for the game menu and **SELECT + START** to save and eject.
 
+Over an Android game, the slot. cap's press and hold are set in **Settings → Systems → Android** ([Android Games](Android-Games)).
+
 ## KONKR Pocket Advance
 
 Its 960 × 640, 3:2 screen is the one slot.'s interface was drawn for; the GBA fills it exactly. **Frame Pacing** starts on **Native**. Its built-in controls are called **KONKR Controls** in **Settings → Controls**. Motion games use its accelerometer.
